@@ -1,0 +1,1243 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>加湿器徹底比較データベース｜国内42機種調査から厳選した用途別ベスト7台｜LIFEOPT LAB</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F4F6F9;
+      color: #0F172A;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+    .highlight-pulse {
+      animation: pulseBorder 2.4s ease-out;
+      border-color: #D97706 !important;
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.25) !important;
+    }
+    @keyframes pulseBorder {
+      0% { transform: scale(1.01); }
+      100% { transform: scale(1); }
+    }
+    .official-widget-box img {
+      max-height: 140px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      margin: 0 auto;
+      display: block;
+    }
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .chevron-icon {
+      transform: rotate(180deg);
+    }
+    .table-scroll::-webkit-scrollbar {
+      height: 5px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased pb-14">
+
+  <!-- 自動消灯式セールバナー（endDateを過ぎると自動で非表示） -->
+  <div id="sale-banner" class="hidden bg-amber-50 border-b border-amber-200 px-3 py-2 text-xs text-amber-950">
+    <div class="w-full max-w-3xl mx-auto flex flex-wrap items-center justify-between gap-1.5">
+      <div class="flex items-center gap-1.5">
+        <span class="bg-amber-600 text-white font-bold px-1.5 py-0.5 rounded text-[10px] shrink-0">SALE開催中</span>
+        <span id="sale-banner-text" class="font-medium leading-tight"></span>
+      </div>
+      <span id="sale-banner-period" class="text-[11px] text-amber-800 font-bold shrink-0"></span>
+    </div>
+  </div>
+
+  <!-- ヘッダー -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="w-full max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center font-black text-xs shrink-0">LL</div>
+        <div class="min-w-0">
+          <div class="text-sm font-black tracking-tight text-slate-900 leading-none truncate">LIFEOPT LAB</div>
+          <div class="text-[11px] text-slate-500 mt-0.5 truncate">暮らし・家電の客観スペック検証ラボ</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <span class="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">調査日: 2026.11.30</span>
+        <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PR・広告掲載</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- スティッキーナビゲーション -->
+  <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="w-full max-w-3xl mx-auto px-2 sm:px-5 py-2">
+      <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5">
+        <a href="#sec-diagnosis" class="text-center py-1.5 px-1 rounded-md bg-slate-900 text-white text-[11px] font-bold truncate">1. 3問診断</a>
+        <a href="#sec-compare" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">2. スペック比較表</a>
+        <a href="#sec-lineup" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">3. ベスト7詳細</a>
+        <a href="#sec-modes" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">4. 方式・手入れ表</a>
+        <a href="#sec-simulator" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">5. 電気代・畳数</a>
+        <a href="#sec-safety" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">6. 安全・選外</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- メインコンテナ（1カラム構成） -->
+  <main class="w-full max-w-3xl mx-auto px-3 sm:px-5 pt-4 space-y-6">
+
+    <!-- ヒーローセクション（上部ネイビー背景・下部白背景キャプション） -->
+    <section class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+      <div class="bg-slate-900 text-white p-4 sm:p-6">
+        <div class="flex flex-wrap items-center gap-1.5 mb-2.5">
+          <span class="inline-block bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded">国内42機種調査軸 × 現行15機種照合 → 厳選7台（8用途No.1）</span>
+          <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">メーカー公式仕様照合済み</span>
+          <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">マイベスト4軸検証基準採用</span>
+        </div>
+        <h1 class="text-lg sm:text-2xl font-black leading-snug tracking-tight">
+          加湿器徹底比較データベース｜用途・部屋別のベスト7台
+        </h1>
+      </div>
+
+      <div class="p-4 sm:p-5 bg-white">
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          「電気代が高い・お手入れが面倒・部屋に合わない」そんな購入後の後悔をゼロに。マイベストの評価軸（加湿能力／お手入れ／給水／電気代）を起点に現行モデルの公式仕様と実売価格を徹底照合し、あなたの用途に合わせた厳選7台を紹介します。
+        </p>
+
+        <!-- 自作比較スライド画像枠（URL設定時のみ自動表示） -->
+        <div id="hero-slide-wrapper" class="hidden mt-4 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
+          <img id="hero-slide-img" src="" alt="加湿器用途別比較まとめ" class="max-h-72 mx-auto rounded object-contain" />
+          <p class="text-[11px] text-slate-500 mt-1.5">▲ 用途別比較早見スライド（LIFEOPT LAB作成）</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション1：3問パーソナル診断 -->
+    <section id="sec-diagnosis" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20">
+      <div class="mb-3.5">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 1 / PERSONAL DIAGNOSIS</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">1. 3問パーソナル診断</h2>
+        <p class="text-xs text-slate-500 mt-0.5">条件を選ぶと、7台の中からベスト推奨1位と次点2位を自動判定します</p>
+      </div>
+
+      <div class="space-y-3">
+        <!-- Q1：3等分均等グリッド -->
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+          <div class="text-xs font-bold text-slate-800 mb-2">Q1. 使う部屋・広さの目安</div>
+          <div class="grid grid-cols-3 gap-1.5" id="q1-group">
+            <button type="button" data-q="q1" data-val="small" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">個室・〜11畳</button>
+            <button type="button" data-q="q1" data-val="medium" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">寝室・〜15畳</button>
+            <button type="button" data-q="q1" data-val="large" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-slate-900 border border-slate-900 text-white">リビング・17畳〜</button>
+          </div>
+        </div>
+
+        <!-- Q2：均等グリッド（スマホ2列×3行 / PC3列×2行） -->
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+          <div class="text-xs font-bold text-slate-800 mb-2">Q2. 一番優先したいポイント</div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5" id="q2-group">
+            <button type="button" data-q="q2" data-val="electric" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">電気代の安さ（省エネ）</button>
+            <button type="button" data-q="q2" data-val="hygiene" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">手入れの楽さ・衛生面</button>
+            <button type="button" data-q="q2" data-val="silent" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">静音性（15dB〜）</button>
+            <button type="button" data-q="q2" data-val="power" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-slate-900 border border-slate-900 text-white">大容量・ハイパワー</button>
+            <button type="button" data-q="q2" data-val="cost" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">価格の安さ（コスパ）</button>
+            <button type="button" data-q="q2" data-val="design" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">デザイン・見た目</button>
+          </div>
+        </div>
+
+        <!-- Q3：3等分均等グリッド -->
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+          <div class="text-xs font-bold text-slate-800 mb-2">Q3. 設置環境・安全面の条件</div>
+          <div class="grid grid-cols-3 gap-1.5" id="q3-group">
+            <button type="button" data-q="q3" data-val="compact" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">省スペース優先</button>
+            <button type="button" data-q="q3" data-val="safety" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">子ども・ペット安全</button>
+            <button type="button" data-q="q3" data-val="standard" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-slate-900 border border-slate-900 text-white">標準・バランス</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 診断結果表示エリア -->
+      <div id="diag-result" class="mt-4 space-y-2.5"></div>
+    </section>
+
+    <!-- セクション2：7機種 横断スペック＆税込価格比較表 -->
+    <section id="sec-compare" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20">
+      <div class="mb-3">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 2 / SPEC MATRIX</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">2. 厳選7機種 横断スペック比較表</h2>
+        <p class="text-xs text-slate-500 mt-0.5">※左右にスクロールできます・機種名タップで下の詳細カルテへ移動します</p>
+      </div>
+
+      <div class="overflow-x-auto table-scroll border border-slate-200 rounded-xl">
+        <table class="w-full text-left border-collapse min-w-[700px] text-xs">
+          <thead>
+            <tr class="bg-slate-900 text-white">
+              <th class="p-2.5 font-bold">用途No.1・機種名</th>
+              <th class="p-2.5 font-bold">実売税込価格</th>
+              <th class="p-2.5 font-bold">独自評価</th>
+              <th class="p-2.5 font-bold">方式 / 加湿量</th>
+              <th class="p-2.5 font-bold">適用畳数 / タンク</th>
+              <th class="p-2.5 font-bold">消費電力 / 運転音</th>
+              <th class="p-2.5 font-bold">寸法 / 重量</th>
+            </tr>
+          </thead>
+          <tbody id="compare-tbody" class="divide-y divide-slate-200 bg-white"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- セクション3：用途別ベスト7機種 詳細カルテ（1カラム縦積み） -->
+    <section id="sec-lineup" class="scroll-mt-20 space-y-4">
+      <div class="px-0.5">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 3 / CURATED LINEUP</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">3. 用途別ベスト7機種 詳細カルテ</h2>
+        <p class="text-xs text-slate-500 mt-0.5">各カード下部のアコーディオンから5軸評価・メリット・買う前の注意点を確認できます</p>
+      </div>
+
+      <div id="cards-container" class="space-y-4"></div>
+    </section>
+
+    <!-- セクション4：加湿方式別・運用＆お手入れ早見表 -->
+    <section id="sec-modes" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20">
+      <div class="mb-3">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 4 / TYPE & MAINTENANCE GUIDE</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">4. 加湿方式別・運用＆お手入れ早見表</h2>
+        <p class="text-xs text-slate-500 mt-0.5">方式ごとの電気代・衛生リスク・フィルター交換目安の客観比較です</p>
+      </div>
+
+      <!-- 方式切り替えタブ -->
+      <div class="flex flex-wrap gap-1.5 mb-3" id="type-tabs"></div>
+
+      <!-- 選択方式の特徴・注意点 -->
+      <div id="type-tip" class="bg-amber-50 border border-amber-200 rounded-xl p-3 mb-3.5 text-xs text-slate-800 leading-relaxed"></div>
+
+      <!-- 該当機種または比較データリスト -->
+      <div id="type-list" class="space-y-2.5"></div>
+
+      <!-- 部屋別の理想的な組み合わせ・給水手間比較 -->
+      <div class="mt-4 pt-4 border-t border-slate-200 space-y-2.5">
+        <div class="text-xs font-black text-slate-900">💡 失敗しない「部屋別・2台併用」ベスト組み合わせ例</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="font-bold text-amber-900 mb-1">👨‍👩‍👧‍👦 ファミリー（LDK＋寝室）</div>
+            <p class="text-slate-700 leading-relaxed">広いリビングはパワー重視の<strong>ダイニチ HD-LX1226</strong>、寝室は15dB・月21円の<strong>パナソニック FE-KFW07</strong>で睡眠と電気代を両立。</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="font-bold text-amber-900 mb-1">⏱️ 時短・掃除の手間最小化</div>
+            <p class="text-slate-700 leading-relaxed">メインはコスパ＆2WAY給水の<strong>SwitchBot</strong>、寝室はフィルター掃除ゼロの<strong>象印 EE-DF50</strong>でメンテナンス負担を分散。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション5：電気代＆適用畳数チェッカー -->
+    <section id="sec-simulator" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-4">
+      <div>
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 5 / COST & ROOM SIZE CHECK</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">5. 電気代＆適用畳数チェッカー</h2>
+      </div>
+
+      <!-- 電気代シミュレーター -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2.5">⚡ 1ヶ月電気代シミュレーター</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3">
+          <div>
+            <label for="sim-model" class="block text-xs font-bold text-slate-700 mb-1">機種（定格/標準消費電力）</label>
+            <select id="sim-model" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800">
+              <option value="fe_kfw07">パナソニック FE-KFW07（強11W / 静か1.6W）</option>
+              <option value="switchbot">SwitchBot W3902300（最大15W）</option>
+              <option value="rain">バルミューダ Rain（2〜23W / 平均目安12W）</option>
+              <option value="hv_t55">シャープ HV-T55-W（強190W / 静音12W）</option>
+              <option value="ee_df50">象印 EE-DF50（加湿時410W / 立上985W）</option>
+              <option value="oyasumist">アイリス オヤスミスト（500W）</option>
+              <option value="hd_lx1226">ダイニチ HD-LX1226（標準670W / eco約22W）</option>
+            </select>
+          </div>
+          <div>
+            <label for="sim-hours" class="block text-xs font-bold text-slate-700 mb-1">1日の運転パターン</label>
+            <select id="sim-hours" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800">
+              <option value="sleep8" selected>就寝時 8時間（最初の1h強＋7h弱/静音）</option>
+              <option value="day12">日中〜夜 12時間（最初の2h強＋10h弱/エコ）</option>
+              <option value="full24">24時間つけっぱなし（最初の2h強＋22h弱/エコ）</option>
+            </select>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-3 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="text-xs text-slate-600">1日あたり目安：約 <strong id="sim-day-cost" class="text-slate-900">0.7</strong>円</div>
+            <div class="text-base font-black text-amber-700">1ヶ月（30日）目安：約<span id="sim-month-cost">21</span>円</div>
+          </div>
+          <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="text-slate-600">1冬（6ヶ月）電気代：約 <strong id="sim-season-cost" class="text-slate-900">126</strong>円</div>
+            <div class="font-black text-slate-900 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-lg">
+              本体代＋1冬電気代＝初年度計：約 <span id="sim-total-cost" class="text-amber-800">23,986</span>円
+            </div>
+          </div>
+        </div>
+        <p id="sim-note" class="text-[11px] text-slate-500 mt-2">※電気代単価31円/kWh（税込）で試算。スチーム式やハイブリッド式は立ち上げ時や湿度低下時に消費電力が上がります。</p>
+      </div>
+
+      <!-- 部屋の広さ・構造別 適合チェッカー -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2">🏠 部屋の広さ・構造別 適合チェッカー</div>
+        <div class="flex flex-wrap items-center gap-2.5 mb-3">
+          <div class="flex items-center gap-1.5">
+            <label for="sim-tatami" class="text-xs font-bold text-slate-700">部屋の広さ（畳）：</label>
+            <input id="sim-tatami" type="number" value="12" min="4" max="35" class="w-20 rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm font-black text-slate-900" />
+          </div>
+          <div class="flex items-center gap-1.5">
+            <label for="sim-structure" class="text-xs font-bold text-slate-700">構造：</label>
+            <select id="sim-structure" class="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-xs font-bold text-slate-800">
+              <option value="prefab" selected>プレハブ洋室（マンション等）</option>
+              <option value="wood">木造和室（戸建て等）</option>
+            </select>
+          </div>
+        </div>
+        <div id="room-result-list" class="space-y-1.5"></div>
+      </div>
+    </section>
+
+    <!-- セクション6：安全運用ルール＆透明性レポート -->
+    <section id="sec-safety" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-4">
+      <div>
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 6 / SAFETY & TRANSPARENCY</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">6. 安全運用ガイド＆選外機種の根拠</h2>
+      </div>
+
+      <!-- 安全運用＆必須アクセサリ -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2">🛡️ 雑菌・やけど・結露を防ぐ3原則</div>
+        <ul class="space-y-1.5 text-xs text-slate-700 leading-relaxed">
+          <li><strong class="text-slate-900">1. 水の毎日交換と定期クエン酸洗浄：</strong>タンクの水は毎日新しい水道水（塩素あり）に入れ替え、カルキ・水垢が溜まったらクエン酸洗浄を実施してください。</li>
+          <li><strong class="text-slate-900">2. スチーム式の吹き出し温度と設置位置：</strong>スチーム式（特にオヤスミスト実測約87℃、象印約65℃）は子どもやペットの手が届かない安定した場所に置き、壁コンセント接続を推奨します。</li>
+          <li><strong class="text-slate-900">3. 過加湿による結露・カビ防止：</strong>室温に対する適正湿度は40〜60%が目安。湿度センサー自動運転を活用し、窓際の結露に注意してください。</li>
+        </ul>
+        <div id="accessory-box" class="mt-3 pt-3 border-t border-slate-200"></div>
+      </div>
+
+      <!-- 選外理由（透明性レポート） -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2">📋 比較検討したが選外とした主要モデルと根拠</div>
+        <div class="space-y-2 text-xs text-slate-700 leading-relaxed">
+          <div class="bg-white rounded-lg p-2.5 border border-slate-200/80">
+            <div class="font-bold text-slate-900">三菱重工サーマル roomist（SHE120等）</div>
+            <p class="mt-0.5">スチームファン蒸発式・1,200mL/h・10Lタンクの有力機でしたが、2023年モデルを最後にメーカーが販売終了しているため現行比較対象から除外しました。</p>
+          </div>
+          <div class="bg-white rounded-lg p-2.5 border border-slate-200/80">
+            <div class="font-bold text-slate-900">ダイソン Purifier Humidify+Cool（PH04）</div>
+            <p class="mt-0.5">UV-C除菌機能を備えた加湿空気清浄機ですが、加湿量（mL/h）の公式公表がなく単機能機との数値比較ができないため選外としました。</p>
+          </div>
+          <div class="bg-white rounded-lg p-2.5 border border-slate-200/80">
+            <div class="font-bold text-slate-900">ドウシシャ「ゴリラのゴリ霧中」</div>
+            <p class="mt-0.5">スチーム式で最大1,000mL/hと高加湿ですが、消費電力1,150Wかつ吹き出し口実測約81℃と高く、日常のリビング用途ではダイニチが優位と判断しました。</p>
+          </div>
+          <div class="bg-white rounded-lg p-2.5 border border-slate-200/80">
+            <div class="font-bold text-slate-900">カドー STEM 500H（HM-C500H）</div>
+            <p class="mt-0.5">自動加熱除菌・5.0Lタンクは魅力的ですが、加湿量500mL/hに対して実売28,580円〜と価格が高く、各用途の決め手数値で上位機に届きませんでした。</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="w-full max-w-3xl mx-auto px-3 sm:px-5 mt-8 pt-5 border-t border-slate-200 text-xs text-slate-500 space-y-1.5">
+    <p class="font-bold text-slate-700">【広告表記・免責事項】</p>
+    <p>本ページはプロモーション（アフィリエイト広告）を含みます。掲載している税込価格・仕様は2026年11月30日時点のメーカー公式ページおよび主要EC・価格比較サイト調査に基づく目安であり、最新の価格・在庫・キャンペーン適用条件は各販売ページにて必ずご確認ください。運転音（dB）の測定条件はメーカーごとに異なります。</p>
+    <p class="pt-1 text-slate-400">© 2026 LIFEOPT LAB All Rights Reserved.</p>
+  </footer>
+
+  <!-- データ＆ロジック（一括管理エリア） -->
+  <script>
+    const PAGE_DATA = {
+      // セールバナー自動消灯設定（endDateを過ぎると自動で非表示）
+      saleConfig: {
+        enabled: true,
+        endDate: "2026-12-06",
+        text: "Amazonブラックフライデー・各家電量販店で加湿器セール実施中（対象・在庫は各販売元で要確認）",
+        periodLabel: "2026/12/06まで"
+      },
+
+      // 自作比較まとめスライド画像URL（空文字なら非表示。URLを入れるとヒーローに表示）
+      summarySlideImageUrl: "",
+
+      // 厳選7機種データ（商品画像URLは imageUrl に、楽天・Amazonリンク作成ツールのHTMLは officialWidgetHtml に貼付）
+      products: [
+        {
+          id: "living",
+          rankLabel: "01",
+          sceneBadge: "リビング・大容量 No.1",
+          name: "ダイニチ工業 HD-LX1226",
+          model: "LX TYPE（2026年モデル）",
+          type: "ハイブリッド式（加熱気化）",
+          priceText: "39,760円〜（税込）",
+          priceSource: "ヤマダウェブコム（2026.11.30調査）",
+          score: "4.8",
+          isAffiliate: true,
+          affiliateLabel: "楽天市場で最新価格を見る",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2bdf8c.15fb74cb.5a2bdf8d.fd434904/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4951272037286%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          officialUrl: "https://www.dainichi-net.co.jp/products/humidifier/lineup/lx2026/",
+          lifeBenefit: "広大なLDKでも結露を抑えつつ一気に適湿へ。トレイカバー交換で冬の掃除ストレスも激減。",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/18547/00000015399405_a01.jpg", // 商品画像URL（Muse側で画像URLまたはBase64を設定すると自動表示）
+          officialWidgetHtml: "",
+          selectionReason: "加湿量1,200mL/h・プレハブ洋室33畳・タンク7.0Lは現行家庭用で最大級。2026年モデルはカンタンフィルタークリーナーも搭載。",
+          specs: {
+            capacity: "7.0L（連続約5.8h）",
+            humidify: "1,200mL/h（標準）",
+            area: "木造20畳 / 洋室33畳",
+            woodMax: 20,
+            prefabMax: 33,
+            power: "665/675W（eco約20W台）",
+            noise: "13〜34dB",
+            sizeWeight: "W390×D289×H405mm / 約6.3kg",
+            maintenance: "交換式フィルター＋トレイカバー"
+          },
+          ratings: [
+            { label: "加湿能力", val: 5.0 },
+            { label: "給水のしやすさ", val: 4.5 },
+            { label: "静音性(13dB〜)", val: 4.5 },
+            { label: "手入れの楽さ", val: 4.4 },
+            { label: "電気代の安さ", val: 3.6 }
+          ],
+          pros: [
+            "標準1,200mL/hの圧倒的パワーで広いLDKも一気に加湿",
+            "カンタンフィルタークリーナー＆使い捨てトレイカバーで掃除負担を軽減",
+            "湿度50〜70%の自動制御＋eco運転で過加湿とムダ電力を抑制"
+          ],
+          cons: [
+            "標準モード時は665/675Wと消費電力が大きく立ち上げ電気代がかかる",
+            "7.0Lタンクは満水時約7kgになり、給水時の持ち運びがやや重い",
+            "本体価格が約4万円〜と高価格帯で、気化フィルター交換費用も発生"
+          ],
+          deductionNote: "減点根拠：標準運転時の大電力（665/675W）と満水タンクの重さ・価格帯を考慮し-0.2点。",
+          modeSpecs: {
+            high: "1,200mL/h / 665・675W / 連続約5.8h",
+            low: "eco運転時 約20〜22W / 最小13dB",
+            care: "トレイカバー交換＋フィルター水洗い"
+          }
+        },
+        {
+          id: "bedroom",
+          rankLabel: "02",
+          sceneBadge: "寝室・静音＆電気代 No.1（2冠）",
+          name: "パナソニック FE-KFW07",
+          model: "ヒーターレス気化式",
+          type: "気化式（ヒーターレス）",
+          priceText: "23,860〜31,532円（税込）",
+          priceSource: "ソフマップ / 楽天市場（2026.11.30調査）",
+          score: "4.8",
+          isAffiliate: true,
+          affiliateLabel: "Amazon・楽天で最安価格と在庫を見る",
+          affiliateUrl: "",
+          officialUrl: "https://panasonic.jp/kashitsu/products/FE-KFW07/spec.html",
+          lifeBenefit: "電気代月約21円で24時間つけっぱなしOK。15dBの静かさで睡眠を妨げない。",
+          imageUrl: "", // 商品画像URL（Muse側で画像URLまたはBase64を設定すると自動表示）
+          officialWidgetHtml: "",
+          selectionReason: "静かモード15dBの静音性と、強700mL/hでも消費電力11W（月約21円試算）の圧倒的省エネ性能を両立し2部門でNo.1。",
+          specs: {
+            capacity: "4.2L（連続約6.0h）",
+            humidify: "700mL/h（お急ぎ800 / 静か150）",
+            area: "木造12畳 / 洋室19畳",
+            woodMax: 12,
+            prefabMax: 19,
+            power: "強11W / 静か1.6W",
+            noise: "15〜44dB（静か15dB）",
+            sizeWeight: "W375×D180×H375mm / 約4.7kg",
+            maintenance: "加湿フィルター（交換目安約10年）"
+          },
+          ratings: [
+            { label: "静音性(15dB)", val: 5.0 },
+            { label: "電気代の安さ", val: 5.0 },
+            { label: "加湿能力", val: 4.6 },
+            { label: "給水のしやすさ", val: 4.3 },
+            { label: "手入れの楽さ", val: 4.0 }
+          ],
+          pros: [
+            "静かモード15dB＋おやすみ自動運転で就寝中の睡眠を妨げない",
+            "強11W・静か1.6Wの超省エネ（就寝8時間試算で月約21円）",
+            "奥行18cmの薄型設計＆吹き出しが熱くならずベッド周りも安全"
+          ],
+          cons: [
+            "静かモード時は150mL/hのため、広い部屋では中(31dB)以上が必要",
+            "気化式のため加湿フィルター（FE-ZKE07）の定期水洗いが必須",
+            "販売店によって2.3万円台〜3.1万円台と実売価格差が大きい"
+          ],
+          deductionNote: "減点根拠：フィルター定期洗浄の手間と店舗間の価格変動幅を考慮し-0.2点。",
+          modeSpecs: {
+            high: "強700mL/h / 11W / 39dB（お急ぎ800mL/h）",
+            low: "静か150mL/h / 1.6W / 15dB",
+            care: "月1回程度フィルター押し洗い（交換目安約10年）"
+          }
+        },
+        {
+          id: "hygiene",
+          rankLabel: "03",
+          sceneBadge: "手入れ・衛生面 No.1",
+          name: "象印マホービン EE-DF50",
+          model: "スチーム式（4.0L）",
+          type: "スチーム式",
+          priceText: "23,768円〜（税込）",
+          priceSource: "価格.com最安（2026.11.30調査）",
+          score: "4.7",
+          isAffiliate: true,
+          affiliateLabel: "楽天市場で最新価格を見る",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2be317.3294cb03.5a2be318.64f9fd28/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-denki%2F77099%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          officialUrl: "https://www.zojirushi.co.jp/syohin/life/humidifier/ee-df/",
+          lifeBenefit: "フィルター掃除・交換をゼロに。ポット感覚でサッと拭くだけで清潔な蒸気が続く。",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-denki/cabinet/shouhingazou/13/77099.jpg", // 商品画像URL（Muse側で画像URLまたはBase64を設定すると自動表示）
+          officialWidgetHtml: "",
+          selectionReason: "フィルターレス＋沸騰煮沸＋広口フッ素加工容器＋クエン酸洗浄モードで、お手入れのしやすさ5.00を誇る衛生面の決定版。",
+          specs: {
+            capacity: "4.0L（連続 強8h〜弱32h）",
+            humidify: "480mL/h",
+            area: "木造8畳 / 洋室13畳",
+            woodMax: 8,
+            prefabMax: 13,
+            power: "湯沸かし985W / 加湿時410W",
+            noise: "公表なし（湯沸かし音あり）",
+            sizeWeight: "W240×D275×H365mm / 2.9kg",
+            maintenance: "フィルターレス（クエン酸洗浄）"
+          },
+          ratings: [
+            { label: "手入れの楽さ", val: 5.0 },
+            { label: "衛生面・安全性", val: 4.9 },
+            { label: "加湿能力", val: 4.3 },
+            { label: "給水のしやすさ", val: 4.1 },
+            { label: "電気代の安さ", val: 2.8 }
+          ],
+          pros: [
+            "フィルター交換一切不要で、ポットと同じ感覚で広口容器を拭くだけ",
+            "水を沸騰させるため雑菌放出リスクが低く、蒸気も約65℃に冷却",
+            "チャイルドロック・ふた開閉ロック・転倒湯もれ防止のトリプル安心設計"
+          ],
+          cons: [
+            "加湿時410W（立ち上げ985W）のため電気代は気化式より大幅に高い",
+            "タンク一体型のため、満水時は本体ごと運ぶ必要がある",
+            "適用畳数は洋室13畳までで、広いリビングのメイン機にはやや小容量"
+          ],
+          deductionNote: "減点根拠：スチーム式特有の電気代の高さ（加湿時410W）を考慮し-0.3点。",
+          modeSpecs: {
+            high: "480mL/h / 加湿時410W / 連続約8h",
+            low: "ひかえめ運転 / 連続約32h（弱）",
+            care: "フィルター不要・月1〜2回クエン酸洗浄モード"
+          }
+        },
+        {
+          id: "cospa",
+          rankLabel: "04",
+          sceneBadge: "コスパ最重視 No.1",
+          name: "SwitchBot 気化式加湿器",
+          model: "W3902300",
+          type: "気化式",
+          priceText: "15,291円〜（税込）",
+          priceSource: "価格.com最安（2026.11.30調査）",
+          score: "4.6",
+          isAffiliate: true,
+          affiliateLabel: "楽天市場で最新価格を見る",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2be3f5.ea8e3b10.5a2be3f6.7cb2db36/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F0850046603990-22-4620-n%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          officialUrl: "https://www.switchbot.jp/products/switchbot-evaporative-humidifier",
+          lifeBenefit: "1.5万円台で19畳対応＆アプリ自動運転。初期費用も電気代も抑えてリビングを快適に。",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/jism/cabinet/0024/0850046603990.jpg", // 商品画像URL（Muse側で画像URLまたはBase64を設定すると自動表示）
+          officialWidgetHtml: "",
+          selectionReason: "1.5万円台で加湿量700mL/h・洋室19畳・消費電力15Wを実現。2WAY給水とアプリ連携も備え、本体価格＋電気代のコスパが抜群。",
+          specs: {
+            capacity: "4.5L（連続6〜22.5h）",
+            humidify: "700mL/h",
+            area: "木造12畳 / 洋室19畳",
+            woodMax: 12,
+            prefabMax: 19,
+            power: "15W（最大）",
+            noise: "最小18dB",
+            sizeWeight: "W380×D200×H402.5mm / 5.8kg",
+            maintenance: "宙吊り式加湿フィルター"
+          },
+          ratings: [
+            { label: "コスパ", val: 5.0 },
+            { label: "電気代の安さ", val: 5.0 },
+            { label: "給水のしやすさ", val: 4.7 },
+            { label: "加湿能力", val: 4.6 },
+            { label: "手入れの楽さ", val: 3.9 }
+          ],
+          pros: [
+            "15,291円〜で洋室19畳対応の700mL/h・4.5Lタンクと実用性が高い",
+            "上部給水とタンク着脱の2WAY給水＋フィルター乾燥機能を搭載",
+            "消費電力15Wの省エネ設計に加え、スマホアプリや音声操作に対応"
+          ],
+          cons: [
+            "気化式のため加湿フィルターの定期洗浄・交換が必要",
+            "最小運転音18dB（静か）だが、強運転時はパナソニックよりやや大きめ",
+            "スマート機能を使うにはWi-Fi環境とSwitchBotアプリの設定が必要"
+          ],
+          deductionNote: "減点根拠：気化フィルターのメンテナンス負担と強運転時の静音性差を考慮し-0.4点。",
+          modeSpecs: {
+            high: "強700mL/h / 最大15W / 連続6h",
+            low: "静か / 18dB / 連続22.5h",
+            care: "フィルター乾燥機能あり・定期水洗い"
+          }
+        },
+        {
+          id: "solo",
+          rankLabel: "05",
+          sceneBadge: "一人暮らし・小型 No.1",
+          name: "アイリスオーヤマ オヤスミスト",
+          model: "AHM-MHU40A",
+          type: "スチーム式",
+          priceText: "11,800円（税込）",
+          priceSource: "マイベスト最安（2026.11.30調査）",
+          score: "4.5",
+          isAffiliate: true,
+          affiliateLabel: "楽天市場で最新価格を見る",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2be4dc.1151d48e.5a2be4dd.68f5a6f5/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcarmeister-2%2Fahm-mhu40a-h%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          officialUrl: "https://www.irisohyama.co.jp/products/electrical-appliances/seasonal-appliances/humidifier/heated/heated-humidifier-large-capacity-type/",
+          lifeBenefit: "ワンルームの棚にすっきり収まり、丸洗い＆減光おやすみモードで一人暮らしの冬が快適に。",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/carmeister-2/cabinet/11738699/mhu40a.jpg", // 商品画像URL（Muse側で画像URLまたはBase64を設定すると自動表示）
+          officialWidgetHtml: "",
+          selectionReason: "幅22.5×奥行23.5cmのコンパクトサイズで400mL/h・洋室11畳をカバー。フィルターレス＆分解丸洗いでおやすみモードも搭載。",
+          specs: {
+            capacity: "2.0L（連続5〜10h）",
+            humidify: "400mL/h（弱200 / 中300）",
+            area: "木造7畳 / 洋室11畳",
+            woodMax: 7,
+            prefabMax: 11,
+            power: "500W",
+            noise: "最小24dB（公称）",
+            sizeWeight: "W225×D235×H330mm / 2.9kg",
+            maintenance: "フィルターレス（分解丸洗い）"
+          },
+          ratings: [
+            { label: "手入れの楽さ", val: 5.0 },
+            { label: "省スペース性", val: 4.9 },
+            { label: "コスパ", val: 4.7 },
+            { label: "加湿能力", val: 4.0 },
+            { label: "電気代の安さ", val: 2.9 }
+          ],
+          pros: [
+            "設置面積約529cm²の小型設計でワンルームの机や棚にも置きやすい",
+            "水・蒸気の通り道をすべて分解丸洗いでき、フッ素加工で汚れも落ちやすい",
+            "おやすみモード（6/8/10h）はライト減光＋完全蒸発防止でこびりつきを抑制"
+          ],
+          cons: [
+            "蒸気の吹き出し口が実測約87℃と高温になるため設置場所に要注意",
+            "タンク2.0Lのため強モード（400mL/h）では約5時間で給水が必要",
+            "消費電力500Wのため、24時間つけっぱなしだと電気代がかさむ"
+          ],
+          deductionNote: "減点根拠：吹き出し口高温（約87℃）、2.0Lの給水頻度、500Wの電気代を考慮し-0.5点。",
+          modeSpecs: {
+            high: "強400mL/h / 500W / 連続約5h",
+            low: "弱200mL/h / 連続約10h / 24dB",
+            care: "分解丸洗いOK・2ヶ月に1度クエン酸洗浄推奨"
+          }
+        },
+        {
+          id: "kids",
+          rankLabel: "06",
+          sceneBadge: "子ども部屋・ペット No.1",
+          name: "シャープ HV-T55-W",
+          model: "プラズマクラスター7000搭載",
+          type: "ハイブリッド式（加熱気化）",
+          priceText: "16,980円〜（税込）",
+          priceSource: "価格.com最安（2026.11.30調査）",
+          score: "4.5",
+          isAffiliate: true,
+          affiliateLabel: "楽天市場で最新価格を見る",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2be58b.eb43c387.5a2be58c.8a2740be/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fa-price%2F2980000491108%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          officialUrl: "https://jp.sharp/kashitsu/products/hvt55/spec/",
+          lifeBenefit: "吹出口が熱くならない安心設計＋上から注げる「どっちも給水」で子育て・ペット家庭に最適。",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/a-price/cabinet/orj/45/0-2980000491108.jpg", // 商品画像URL（Muse側で画像URLまたはBase64を設定すると自動表示）
+          officialWidgetHtml: "",
+          selectionReason: "吹き出し口温度が実測約26℃と熱くならず、チャイルドロック＆プラズマクラスター搭載で子どもやペットがいる部屋に最適。",
+          specs: {
+            capacity: "4.0L（どっちも給水）",
+            humidify: "強550mL/h（静音200）",
+            area: "木造9畳 / 洋室15畳",
+            woodMax: 9,
+            prefabMax: 15,
+            power: "強190W / 静音12W / エコ24W",
+            noise: "23〜37dB",
+            sizeWeight: "W272×D220×H455mm / 約5.2kg",
+            maintenance: "抗菌気化フィルター（交換目安48ヶ月）"
+          },
+          ratings: [
+            { label: "安全性(約26℃)", val: 5.0 },
+            { label: "給水のしやすさ", val: 4.7 },
+            { label: "加湿能力", val: 4.3 },
+            { label: "電気代の安さ", val: 4.1 },
+            { label: "静音性", val: 4.0 }
+          ],
+          pros: [
+            "蒸気が見えない加熱気化式で吹き出し口実測約26℃、やけどリスクが低い",
+            "上から注ぐ・トレーを外す「どっちも給水」で毎日の給水がスムーズ",
+            "エコモード（強24W）＆温度・湿度Wセンサーで電気代を抑えつつ自動運転"
+          ],
+          cons: [
+            "加湿フィルターの定期洗浄と交換（目安8シーズン/48ヶ月）が必要",
+            "静音モードでも23dBで、パナソニック（15dB）よりはわずかに音がある",
+            "プラズマクラスターイオン発生ユニット等の清掃・管理が伴う"
+          ],
+          deductionNote: "減点根拠：フィルター清掃・交換の手間と静音時の運転音（23dB）を考慮し-0.5点。",
+          modeSpecs: {
+            high: "強550mL/h / 190W（エコ24W） / 連続約7.2h",
+            low: "静音200mL/h / 12W / 23dB / 連続約19h",
+            care: "分解洗浄構造・フィルター乾燥機能あり"
+          }
+        },
+        {
+          id: "design",
+          rankLabel: "07",
+          sceneBadge: "デザイン性 No.1",
+          name: "バルミューダ Rain ERN-1100SD",
+          model: "スタンダードモデル",
+          type: "気化式",
+          priceText: "53,400円〜（税込）",
+          priceSource: "蔦屋家電 / 希望小売53,900円（2026.11.30調査）",
+          score: "4.4",
+          isAffiliate: true,
+          affiliateLabel: "Amazon・楽天で最安価格と在庫を見る",
+          affiliateUrl: "",
+          officialUrl: "https://store.tsite.jp/item-detail/electronics/23451.html",
+          lifeBenefit: "タンクレスの壺型で上から水を注ぐ所作が心地よい。生活感を出さずに部屋を潤す。",
+          imageUrl: "", // 商品画像URL（Muse側で画像URLまたはBase64を設定すると自動表示）
+          officialWidgetHtml: "",
+          selectionReason: "壺型の美しいタンクレス構造と、上から水を直接注ぐ体験が唯一無二。最小6dBの静音性と洋室17畳対応の実用性能も両立。",
+          specs: {
+            capacity: "4.2L（タンクレスボウル）",
+            humidify: "150〜600mL/h（5段階）",
+            area: "プレハブ洋室 約17畳",
+            woodMax: 10,
+            prefabMax: 17,
+            power: "2〜23W",
+            noise: "6〜42dB",
+            sizeWeight: "W350×D350×H374mm / 約5.7kg",
+            maintenance: "加湿フィルター＋酵素プレフィルター"
+          },
+          ratings: [
+            { label: "デザイン・体験", val: 5.0 },
+            { label: "静音性(6dB〜)", val: 4.9 },
+            { label: "電気代の安さ", val: 4.7 },
+            { label: "加湿能力", val: 4.4 },
+            { label: "コスパ", val: 3.0 }
+          ],
+          pros: [
+            "生活感を感じさせない壺型フォルムと有機ELディスプレイの直感操作",
+            "タンクレスで上から水を注ぐだけで給水でき、ボウルも丸洗い可能",
+            "消費電力2〜23W・運転音6〜42dBと基本性能も極めて優秀"
+          ],
+          cons: [
+            "実売5万円台と非常に高価で、機能単価のコスパ重視派には不向き",
+            "加湿フィルターと酵素プレフィルターの定期交換コストがかかる",
+            "満水時は約10kgになるため、ボウルを持ち運ぶ際は注意が必要"
+          ],
+          deductionNote: "減点根拠：5万円台の本体価格および交換フィルター維持費のコスパを考慮し-0.6点。",
+          modeSpecs: {
+            high: "風量5: 600mL/h / 23W / 42dB",
+            low: "風量1: 150mL/h / 2W / 6dB",
+            care: "給水ボウル丸洗い・酵素プレフィルター採用"
+          }
+        }
+      ],
+
+      // 加湿方式別ガイド
+      types: [
+        {
+          id: "steam",
+          label: "スチーム式",
+          tip: "【スチーム式の特徴】ヒーターで水を沸騰させて加湿するため、雑菌が繁殖しにくくフィルター不要で手入れが最もラク。一方で電気代は高め（月約2,090円目安/マイベスト試算）で、吹き出し口の高温に注意が必要です。",
+          models: ["hygiene", "solo"]
+        },
+        {
+          id: "vapor",
+          label: "気化式（ヒーターレス）",
+          tip: "【気化式の特徴】水を含んだフィルターに風を当てて気化させるため、消費電力が極小（月約21〜40円目安）で過加湿になりにくいのが強み。ただし加湿フィルターの定期的な洗浄・交換が必須です。",
+          models: ["bedroom", "cospa", "design"]
+        },
+        {
+          id: "hybrid",
+          label: "ハイブリッド式（加熱気化）",
+          tip: "【ハイブリッド式の特徴】ヒーターの温風と気化式を組み合わせ、立ち上がりの加湿力と安全性（吹き出し温度が低い）を両立。電気代は中程度（月約410円目安）で、ecoモード活用でさらに節約できます。",
+          models: ["living", "kids"]
+        },
+        {
+          id: "ultrasonic",
+          label: "超音波式（今回選外の理由）",
+          tip: "【超音波式の特徴と選外理由】本体が安くデザイン性も豊富で電気代も安価（月約150円目安）ですが、水を振動でそのまま噴霧するためタンク内の雑菌や白い粉（カルキ）を室内に放出しやすいリスクがあります。今回の厳選7台では衛生面・メンテナンス確実性を優先し、気化式・スチーム式・ハイブリッド式を中心に選出しました。",
+          models: [],
+          extraNotes: [
+            { name: "カドー STEM 700i（HM-C700i）", badge: "超音波式・デザイン", note: "急速700mL/h・19〜42W・54,890円。美しいタワー型ですが、カートリッジ交換（約6ヶ月目安）とタンク2.3Lの給水頻度がネック。" },
+            { name: "Carepod Cube Pro Plus（J60HV）", badge: "超音波＋低温加熱", note: "440mL/h・通常39,000円。洗うパーツ3つ＋SUS304ステンレス＋UVC除菌で清潔性は優秀ですが、加湿量と価格バランスで選外。" }
+          ]
+        }
+      ],
+
+      // 電気代計算用モデル定義（31円/kWh基準）
+      simModels: {
+        fe_kfw07: { name: "パナソニック FE-KFW07", basePrice: 23860, highW: 11, lowW: 1.6, note: "※強11W・静か1.6Wで算出。つけっぱなしでも月数十円レベルの超省エネ設計です。" },
+        switchbot: { name: "SwitchBot W3902300", basePrice: 15291, highW: 15, lowW: 5, note: "※最大15W（弱・静か時は推定約5W目安）で試算。15W連続24時間でも月約335円が上限です。" },
+        rain: { name: "バルミューダ Rain", basePrice: 53400, highW: 23, lowW: 2, note: "※最大23W・最小2Wで算出。気化式のため電気代は非常に低く抑えられます。" },
+        hv_t55: { name: "シャープ HV-T55-W", basePrice: 16980, highW: 190, lowW: 12, note: "※強190W・静音12Wで算出。エコモード（強24W）を使えばさらに安く運用できます。" },
+        ee_df50: { name: "象印 EE-DF50", basePrice: 23768, highW: 410, lowW: 200, note: "※加湿時410W（立ち上げ時985Wは約15〜20分・約8〜10円別途）・ひかえめ時目安で試算。" },
+        oyasumist: { name: "アイリス オヤスミスト", basePrice: 11800, highW: 500, lowW: 250, note: "※定格500W・弱運転時目安で試算。就寝時おやすみモード等の限定利用向きです。" },
+        hd_lx1226: { name: "ダイニチ HD-LX1226", basePrice: 39760, highW: 670, lowW: 22, note: "※標準665/675W平均・湿度到達後のeco運転22W目安で試算。室温・湿度により変動します。" }
+      },
+
+      // 必須アクセサリ
+      accessories: [
+        {
+          name: "加湿器用 クエン酸クリーナー",
+          note: "スチーム式のカルキ汚れ・水垢落としに必須。定期洗浄でニオイと故障を防止。",
+          url: "https://www.amazon.co.jp/s?k=%E5%8A%A0%E6%B9%BF%E5%99%A8+%E3%82%AF%E3%82%A8%E3%83%B3%E9%85%B8"
+        },
+        {
+          name: "デジタル温湿度計（結露・乾燥管理）",
+          note: "部屋の適正湿度（40〜60%）を把握し、過加湿やカビ発生を防ぐための基準器。",
+          url: "https://www.amazon.co.jp/s?k=%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB+%E6%B8%A9%E6%B9%BF%E5%BA%A6%E8%A8%88"
+        }
+      ]
+    };
+
+    // 1. セールバナー自動消灯ロジック
+    function initSaleBanner() {
+      const cfg = PAGE_DATA.saleConfig;
+      if (!cfg || !cfg.enabled) return;
+      const now = new Date();
+      const end = new Date(cfg.endDate + "T23:59:59+09:00");
+      if (now <= end) {
+        const banner = document.getElementById("sale-banner");
+        document.getElementById("sale-banner-text").textContent = cfg.text;
+        document.getElementById("sale-banner-period").textContent = cfg.periodLabel;
+        banner.classList.remove("hidden");
+      }
+    }
+
+    // 2. 自作比較スライド画像表示ロジック
+    function initHeroSlide() {
+      if (PAGE_DATA.summarySlideImageUrl) {
+        document.getElementById("hero-slide-img").src = PAGE_DATA.summarySlideImageUrl;
+        document.getElementById("hero-slide-wrapper").classList.remove("hidden");
+      }
+    }
+
+    // 3. 3問パーソナル診断ロジック
+    const diagState = { q1: "large", q2: "power", q3: "standard" };
+
+    function evaluateDiagnosis() {
+      const scores = PAGE_DATA.products.map(p => {
+        let pts = parseFloat(p.score) * 10;
+
+        // Q1: 部屋の広さ
+        if (diagState.q1 === "small") {
+          if (p.id === "solo" || p.id === "hygiene") pts += 18;
+          if (p.id === "living" || p.id === "design") pts -= 14;
+        } else if (diagState.q1 === "medium") {
+          if (p.id === "bedroom" || p.id === "kids" || p.id === "hygiene" || p.id === "cospa") pts += 15;
+        } else if (diagState.q1 === "large") {
+          if (p.id === "living" || p.id === "bedroom" || p.id === "cospa") pts += 22;
+          if (p.id === "solo") pts -= 25;
+        }
+
+        // Q2: 最優先ポイント
+        if (diagState.q2 === "electric") {
+          if (p.id === "bedroom") pts += 34;
+          if (p.id === "cospa" || p.id === "design") pts += 20;
+          if (p.id === "hygiene" || p.id === "solo") pts -= 18;
+        } else if (diagState.q2 === "hygiene") {
+          if (p.id === "hygiene") pts += 36;
+          if (p.id === "solo") pts += 24;
+        } else if (diagState.q2 === "silent") {
+          if (p.id === "bedroom") pts += 34;
+          if (p.id === "design" || p.id === "cospa") pts += 18;
+        } else if (diagState.q2 === "power") {
+          if (p.id === "living") pts += 36;
+          if (p.id === "bedroom" || p.id === "cospa") pts += 14;
+        } else if (diagState.q2 === "cost") {
+          if (p.id === "cospa") pts += 34;
+          if (p.id === "solo" || p.id === "kids") pts += 22;
+        } else if (diagState.q2 === "design") {
+          if (p.id === "design") pts += 38;
+        }
+
+        // Q3: 設置・安全条件
+        if (diagState.q3 === "compact") {
+          if (p.id === "solo" || p.id === "bedroom" || p.id === "kids") pts += 16;
+          if (p.id === "living" || p.id === "design") pts -= 14;
+        } else if (diagState.q3 === "safety") {
+          if (p.id === "kids" || p.id === "bedroom") pts += 24;
+          if (p.id === "solo") pts -= 16;
+        }
+
+        return { product: p, pts };
+      });
+
+      scores.sort((a, b) => b.pts - a.pts);
+      const top1 = scores[0].product;
+      const top2 = scores[1].product;
+
+      const container = document.getElementById("diag-result");
+      container.innerHTML = [
+        { label: "ベスト推奨 1位", item: top1, primary: true },
+        { label: "次点候補 2位", item: top2, primary: false }
+      ].map(({ label, item, primary }) => `
+        <div class="rounded-xl p-3.5 border ${primary ? "bg-amber-50/90 border-amber-300" : "bg-slate-50 border-slate-200"} flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="text-[10px] font-black px-2 py-0.5 rounded ${primary ? "bg-amber-600 text-white" : "bg-slate-700 text-white"}">${label}</span>
+              <span class="text-xs font-black text-slate-900">独自評価 ★${item.score}</span>
+              <span class="text-[10px] font-bold text-slate-600 bg-white border border-slate-200 px-1.5 py-0.5 rounded">${item.type}</span>
+            </div>
+            <div class="text-sm font-black text-slate-900">${item.name} <span class="text-xs font-bold text-amber-800 ml-1">${item.priceText}</span></div>
+            <p class="text-xs text-slate-600 mt-1 leading-snug">${item.selectionReason}</p>
+          </div>
+          <a href="#card-${item.id}" onclick="highlightCard('${item.id}')" class="shrink-0 text-center py-2 px-3.5 rounded-lg text-xs font-bold ${primary ? "bg-slate-900 text-white" : "bg-white text-slate-800 border border-slate-300"}">
+            詳細カルテを見る ↓
+          </a>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".diag-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const q = btn.dataset.q;
+        const val = btn.dataset.val;
+        diagState[q] = val;
+        document.querySelectorAll(`.diag-btn[data-q="${q}"]`).forEach(b => {
+          b.classList.remove("bg-slate-900", "border-slate-900", "text-white");
+          b.classList.add("bg-white", "border-slate-300", "text-slate-700");
+        });
+        btn.classList.remove("bg-white", "border-slate-300", "text-slate-700");
+        btn.classList.add("bg-slate-900", "border-slate-900", "text-white");
+        evaluateDiagnosis();
+      });
+    });
+
+    // 4. 横断スペック比較表レンダリング
+    function renderCompareTable() {
+      const tbody = document.getElementById("compare-tbody");
+      tbody.innerHTML = PAGE_DATA.products.map(p => `
+        <tr class="hover:bg-slate-50">
+          <td class="p-2.5">
+            <span class="inline-block text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 mb-0.5">${p.sceneBadge}</span>
+            <div>
+              <a href="#card-${p.id}" onclick="highlightCard('${p.id}')" class="font-black text-slate-900 underline decoration-slate-300 hover:decoration-amber-600">${p.name}</a>
+            </div>
+          </td>
+          <td class="p-2.5">
+            <div class="font-black text-amber-800 whitespace-nowrap">${p.priceText}</div>
+            <div class="text-[10px] text-slate-400">${p.priceSource}</div>
+          </td>
+          <td class="p-2.5 font-black text-slate-900 whitespace-nowrap">★ ${p.score} <span class="text-[10px] font-normal text-slate-400">/ 5.0</span></td>
+          <td class="p-2.5">
+            <div class="font-bold text-slate-800">${p.type}</div>
+            <div class="text-[11px] text-slate-500">${p.specs.humidify}</div>
+          </td>
+          <td class="p-2.5">
+            <div class="font-bold text-slate-800">${p.specs.area}</div>
+            <div class="text-[11px] text-slate-500">タンク ${p.specs.capacity}</div>
+          </td>
+          <td class="p-2.5">
+            <div class="font-bold text-slate-800">${p.specs.power}</div>
+            <div class="text-[11px] text-slate-500">運転音: ${p.specs.noise}</div>
+          </td>
+          <td class="p-2.5 text-[11px] text-slate-700">${p.specs.sizeWeight}</td>
+        </tr>
+      `).join("");
+    }
+
+    // 5. 用途別ベスト7機種 詳細カルテレンダリング（1カラム）
+    function renderCards() {
+      const container = document.getElementById("cards-container");
+      container.innerHTML = PAGE_DATA.products.map(p => `
+        <article id="card-${p.id}" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm transition-all scroll-mt-24">
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <span class="inline-block bg-amber-600 text-white text-[11px] font-black px-2.5 py-0.5 rounded">
+              ${p.rankLabel}｜${p.sceneBadge}
+            </span>
+            <div class="bg-slate-900 text-white px-2.5 py-1 rounded-lg text-right shrink-0">
+              <span class="text-[9px] block leading-none text-slate-300">独自評価</span>
+              <span class="text-sm font-black text-amber-400 leading-tight">${p.score}<span class="text-[10px] text-white font-normal">/5</span></span>
+            </div>
+          </div>
+
+          <h3 class="text-base sm:text-lg font-black text-slate-900 leading-snug">
+            ${p.name} <span class="text-xs font-normal text-slate-500">(${p.model})</span>
+          </h3>
+          <div class="mt-1 flex flex-wrap items-baseline gap-2">
+            <span class="text-lg font-black text-amber-800">${p.priceText}</span>
+            <span class="text-[11px] text-slate-400">${p.priceSource}</span>
+          </div>
+
+          <!-- 商品画像スロット（imageUrl または officialWidgetHtml 設定時に独立白枠で自動表示） -->
+          ${p.imageUrl ? `
+            <div class="my-3 bg-white border border-slate-200 rounded-xl p-3 text-center">
+              <img src="${p.imageUrl}" alt="${p.name}" class="max-h-48 w-auto max-w-full mx-auto object-contain rounded-lg" />
+            </div>
+          ` : ""}
+          ${p.officialWidgetHtml ? `
+            <div class="official-widget-box my-3 bg-white border border-slate-200 rounded-xl p-2.5 text-center">
+              ${p.officialWidgetHtml}
+            </div>
+          ` : ""}
+
+          <div class="mt-2.5 bg-amber-50 border border-amber-200 rounded-xl p-2.5 text-xs text-amber-950 font-bold leading-snug">
+            ✨ この機種で変わる暮らし：${p.lifeBenefit}
+          </div>
+
+          <p class="mt-2 bg-slate-50 border border-slate-200/80 rounded-xl p-3 text-xs text-slate-700 leading-relaxed">
+            <strong class="text-slate-900">選定理由：</strong>${p.selectionReason}
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 text-xs">
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">加湿方式 / 加湿量</span>
+              <strong class="text-slate-800">${p.specs.humidify}</strong>
+            </div>
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">適用畳数</span>
+              <strong class="text-slate-800">${p.specs.area}</strong>
+            </div>
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">消費電力 / 運転音</span>
+              <strong class="text-slate-800">${p.specs.power} / ${p.specs.noise}</strong>
+            </div>
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">お手入れ</span>
+              <strong class="text-slate-800">${p.specs.maintenance}</strong>
+            </div>
+          </div>
+
+          <div class="mt-3.5 pt-3 border-t border-slate-100 space-y-2">
+            ${p.affiliateUrl ? `<a href="${p.affiliateUrl}" target="_blank" rel="noopener noreferrer sponsored" class="block w-full text-center py-2.5 px-4 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-black text-xs sm:text-sm shadow-sm transition">
+              ${p.affiliateLabel} ↗
+            </a>` : ``}
+
+            <details class="group">
+              <summary class="cursor-pointer select-none flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700">
+                <span>5軸評価・メリット・買う前の注意点を見る</span>
+                <svg class="chevron-icon w-3.5 h-3.5 text-slate-500 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </summary>
+
+              <div class="mt-2.5 pt-2.5 border-t border-slate-100 space-y-3 text-xs leading-relaxed">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-slate-700">
+                  <span><strong class="text-slate-900">本体寸法・重量：</strong>${p.specs.sizeWeight}（タンク：${p.specs.capacity}）</span>
+                  <a href="${p.officialUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] font-bold text-amber-700 underline">メーカー公式・詳細仕様 ↗</a>
+                </div>
+
+                <div class="space-y-1.5 bg-slate-50 p-3 rounded-xl border border-slate-200/70">
+                  ${p.ratings.map(r => `
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-slate-700 font-medium">${r.label}</span>
+                      <div class="flex items-center gap-2 flex-1 max-w-[160px]">
+                        <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+                          <div class="bg-amber-500 h-full rounded-full" style="width: ${(r.val / 5) * 100}%"></div>
+                        </div>
+                        <span class="font-bold text-slate-900 w-6 text-right">${r.val.toFixed(1)}</span>
+                      </div>
+                    </div>
+                  `).join("")}
+                </div>
+
+                <div>
+                  <div class="font-bold text-emerald-800 mb-1">◎ 強み・メリット</div>
+                  <ul class="list-disc pl-4 space-y-1 text-slate-700">
+                    ${p.pros.map(item => `<li>${item}</li>`).join("")}
+                  </ul>
+                </div>
+
+                <div>
+                  <div class="font-bold text-rose-800 mb-1">▲ 買う前の注意点</div>
+                  <ul class="list-disc pl-4 space-y-1 text-slate-700">
+                    ${p.cons.map(item => `<li>${item}</li>`).join("")}
+                  </ul>
+                </div>
+
+                <div class="bg-amber-50/80 border border-amber-200 rounded-lg p-2.5 text-[11px] text-slate-700">
+                  ${p.deductionNote}
+                </div>
+              </div>
+            </details>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    // 6. 加湿方式別・運用＆お手入れ早見表
+    let activeTypeId = "vapor";
+
+    function renderModesSection() {
+      const tabsEl = document.getElementById("type-tabs");
+      tabsEl.innerHTML = PAGE_DATA.types.map(t => `
+        <button type="button" onclick="selectType('${t.id}')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${t.id === activeTypeId ? "bg-slate-900 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"}">
+          ${t.label}
+        </button>
+      `).join("");
+
+      const currentType = PAGE_DATA.types.find(t => t.id === activeTypeId);
+      document.getElementById("type-tip").textContent = currentType.tip;
+
+      const listEl = document.getElementById("type-list");
+      if (currentType.extraNotes && currentType.extraNotes.length > 0) {
+        listEl.innerHTML = currentType.extraNotes.map(n => `
+          <div class="bg-slate-50 rounded-xl border border-slate-200 p-3 text-xs">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <div class="font-black text-slate-900">${n.name}</div>
+              <span class="text-[10px] font-bold text-slate-700 bg-slate-200 px-2 py-0.5 rounded shrink-0">${n.badge}</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">${n.note}</p>
+          </div>
+        `).join("");
+        return;
+      }
+      listEl.innerHTML = currentType.models.map(id => {
+        const p = PAGE_DATA.products.find(item => item.id === id);
+        return `
+          <div class="bg-slate-50 rounded-xl border border-slate-200 p-2.5 sm:p-3">
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <div class="font-black text-xs sm:text-sm text-slate-900">${p.name}</div>
+              <span class="text-[10px] font-bold text-amber-900 bg-amber-100 px-2 py-0.5 rounded shrink-0">${p.sceneBadge}</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-1.5 bg-white rounded-lg border border-slate-200/80 p-2 text-xs">
+              <div>
+                <span class="block text-[9px] text-slate-400">強・標準運転</span>
+                <span class="font-bold text-slate-800">${p.modeSpecs.high}</span>
+              </div>
+              <div class="sm:border-x sm:border-slate-100 sm:px-2">
+                <span class="block text-[9px] text-slate-400">弱・静音・エコ</span>
+                <span class="font-bold text-amber-800">${p.modeSpecs.low}</span>
+              </div>
+              <div>
+                <span class="block text-[9px] text-slate-400">お手入れ目安</span>
+                <span class="font-bold text-slate-700">${p.modeSpecs.care}</span>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    window.selectType = function(typeId) {
+      activeTypeId = typeId;
+      renderModesSection();
+    };
+
+    // 7. 電気代＆適用畳数チェッカー
+    function updateSimulators() {
+      const modelKey = document.getElementById("sim-model").value;
+      const pattern = document.getElementById("sim-hours").value;
+      const m = PAGE_DATA.simModels[modelKey] || PAGE_DATA.simModels.fe_kfw07;
+
+      let highH = 1;
+      let lowH = 7;
+      if (pattern === "day12") {
+        highH = 2;
+        lowH = 10;
+      } else if (pattern === "full24") {
+        highH = 2;
+        lowH = 22;
+      }
+
+      const dayKwh = ((m.highW * highH) + (m.lowW * lowH)) / 1000;
+      const dayCost = dayKwh * 31;
+      const monthCost = dayCost * 30;
+      const seasonCost = monthCost * 6;
+      const totalCost = m.basePrice + seasonCost;
+
+      document.getElementById("sim-day-cost").textContent = dayCost.toFixed(1);
+      document.getElementById("sim-month-cost").textContent = Math.round(monthCost).toLocaleString();
+      document.getElementById("sim-season-cost").textContent = Math.round(seasonCost).toLocaleString();
+      document.getElementById("sim-total-cost").textContent = Math.round(totalCost).toLocaleString();
+      document.getElementById("sim-note").textContent = m.note + "（電気代単価31円/kWh・本体最安目安 " + m.basePrice.toLocaleString() + "円で試算）";
+
+      const tatami = Math.max(4, Math.min(40, parseFloat(document.getElementById("sim-tatami").value) || 12));
+      const structure = document.getElementById("sim-structure").value;
+
+      const roomList = document.getElementById("room-result-list");
+      roomList.innerHTML = PAGE_DATA.products.map(p => {
+        const maxTatami = structure === "wood" ? p.specs.woodMax : p.specs.prefabMax;
+        let statusClass = "bg-rose-100 text-rose-800";
+        let statusText = `▲ 能力不足（目安〜${maxTatami}畳）`;
+        if (maxTatami >= tatami + 3) {
+          statusClass = "bg-emerald-100 text-emerald-800";
+          statusText = `◎ 余裕で適合（〜${maxTatami}畳）`;
+        } else if (maxTatami >= tatami) {
+          statusClass = "bg-amber-100 text-amber-800";
+          statusText = `○ 適合（〜${maxTatami}畳）`;
+        }
+        return `
+          <div class="flex items-center justify-between gap-2 bg-white rounded-lg px-3 py-2 border border-slate-200 text-xs">
+            <span class="font-bold text-slate-800">${p.name} <span class="text-[11px] font-normal text-slate-400">(${p.specs.humidify})</span></span>
+            <span class="shrink-0 font-black px-2 py-0.5 rounded text-[11px] ${statusClass}">${statusText}</span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    document.getElementById("sim-model").addEventListener("change", updateSimulators);
+    document.getElementById("sim-hours").addEventListener("change", updateSimulators);
+    document.getElementById("sim-tatami").addEventListener("input", updateSimulators);
+    document.getElementById("sim-structure").addEventListener("change", updateSimulators);
+
+    // 8. 必須アクセサリ＆ソース一覧レンダリング
+    function renderAccessoriesAndSources() {
+      const box = document.getElementById("accessory-box");
+      box.innerHTML = `
+        <div class="text-xs font-black text-slate-800 mb-1.5">あわせて揃える必須メンテナンス品（PR）</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          ${PAGE_DATA.accessories.map(acc => `
+            <a href="${acc.url}" target="_blank" rel="noopener noreferrer sponsored" class="block bg-white hover:bg-amber-50 border border-slate-200 rounded-lg p-2.5 transition">
+              <div class="text-xs font-bold text-amber-800">${acc.name} ↗</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">${acc.note}</div>
+            </a>
+          `).join("")}
+        </div>
+      `;
+
+    }
+
+    // 9. アンカーハッシュ強調
+    window.highlightCard = function(id) {
+      const el = document.getElementById("card-" + id);
+      if (!el) return;
+      el.classList.remove("highlight-pulse");
+      void el.offsetWidth;
+      el.classList.add("highlight-pulse");
+    };
+
+    function handleInitialHash() {
+      const hash = window.location.hash.replace("#", "").replace("card-", "");
+      if (!hash) return;
+      const target = document.getElementById("card-" + hash);
+      if (target) {
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: "smooth", block: "center" });
+          highlightCard(hash);
+        }, 250);
+      }
+    }
+
+    // 初期化実行
+    initSaleBanner();
+    initHeroSlide();
+    evaluateDiagnosis();
+    renderCompareTable();
+    renderCards();
+    renderModesSection();
+    updateSimulators();
+    renderAccessoriesAndSources();
+    handleInitialHash();
+    window.addEventListener("hashchange", handleInitialHash);
+  </script>
+</body>
+</html>
