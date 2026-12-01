@@ -1,72 +1,411 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ライフオプト</title>
-<meta name="description" content="日用品のスペック・構造・口コミを徹底的に調べ尽くす、暮らしのリサーチ備忘録。公式仕様や低評価レビューの傾向まで比較分析し、失敗しない物選びのためのデータベースを公開しています。">
-<style>
-:root{
---bg:#F7F4EC; --navy:#0F2942; --gold:#C8A24A; --teal:#2B8A7E;
---card:#FFFFFF; --muted:#5A6B7A;
-}
-*{box-sizing:border-box; margin:0; padding:0;}
-body{background:var(--bg); color:var(--navy); font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif; line-height:1.7;}
-header{background:var(--navy); color:#fff; padding:48px 20px 40px; text-align:center;}
-header.logo{display:inline-flex; align-items:center; justify-content:center; width:64px; height:64px; border:2px solid var(--gold); border-radius:50%; color:var(--gold); font-size:32px; font-weight:700; margin-bottom:16px;}
-header h1{font-size:26px; letter-spacing:.04em;}
-header h1.accent{color:var(--gold);}
-header p{color:#D8DEE4; font-size:14px; margin-top:10px; max-width:640px; margin-left:auto; margin-right:auto;}
-main{max-width:880px; margin:0 auto; padding:36px 20px 56px;}
-h2{font-size:18px; border-left:5px solid var(--gold); padding-left:10px; margin-bottom:18px;}
-.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:16px;}
-.card{background:var(--card); border:1px solid #E4DFD2; border-radius:12px; padding:20px; text-decoration:none; color:var(--navy); display:block; transition:box-shadow.15s ease;}
-a.card:hover{box-shadow:0 4px 16px rgba(15,41,66,.12);}
-.card.tag{display:inline-block; background:var(--teal); color:#fff; font-size:11px; padding:2px 8px; border-radius:999px; margin-bottom:8px;}
-.card.tag.soon{background:#B9C2C9;}
-.card h3{font-size:17px; margin-bottom:6px;}
-.card p{font-size:13px; color:var(--muted);}
-.note{margin-top:32px; font-size:12px; color:var(--muted); background:#FFFDF6; border:1px dashed var(--gold); border-radius:8px; padding:14px 16px;}
-footer{background:var(--navy); color:#D8DEE4; text-align:center; font-size:12px; padding:20px;}
-footer.handle{color:var(--gold);}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIFEOPT LAB｜暮らし・家電の客観スペック徹底比較データベース</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F4F6F9;
+      color: #0F172A;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .chevron-icon {
+      transform: rotate(180deg);
+    }
+  </style>
 </head>
-<body>
-<header>
-<div class="logo">L</div>
-<h1>ライフオプト<span class="accent"></span></h1>
-<p>日用品のスペック・構造・口コミを徹底的に調べ尽くす、暮らしのリサーチ備忘録。広告のうたい文句を鵜呑みにせず、公式仕様や低評価レビューの傾向まで比較分析。「買う前に調べる手間」を省き、納得できる最適解だけを整理して記録しています。</p>
-</header>
-<main>
-<h2>比較データベース</h2>
-<div class="grid">
-<a class="card" href="nonfryer/">
-<span class="tag">公開中</span>
-<h3>ノンフライヤー徹底比較</h3>
-<p>人気機種を公式仕様と実機レビュー傾向で独自比較。3問診断・比較表・詳細カルテ・電気代シミュレーター付き。</p>
-</a>
-<a class="card" href="humidifier/">
-<span class="tag">公開中</span>
-<h3>加湿器徹底比較</h3>
-<p>国内42機種の調査から厳選した用途別ベスト7台。用途別No.1・比較表・詳細カルテ・電気代シミュレーター付き。</p>
-</a>
-<a class="card" href="heater/">
-<span class="tag">公開中</span>
-<h3>電気ヒーター徹底比較</h3>
-<p>現行14機種の調査から厳選した用途別ベスト7台。用途別No.1・比較表・詳細カルテ・電気代シミュレーター・対抗馬の落選理由付き。</p>
-</a>
-<div class="card">
-<span class="tag soon">準備中</span>
-<h3>次のカテゴリ</h3>
-<p>順次追加予定です。</p>
-</div>
-</div>
-<div class="note">
-※このサイトは実物を購入せず、公式仕様・取扱説明書・実機レビューの傾向をもとに独自に比較した調査記録です。一部のページにはアフィリエイト広告（PR）を含みます。
-</div>
-</main>
-<footer>
-<span class="handle">@lifeopt_lab</span>（X / Instagram / Threads）
-</footer>
+<body class="antialiased pb-14">
+
+  <!-- 自動消灯式お知らせ・セールバナー -->
+  <div id="sale-banner" class="hidden bg-amber-50 border-b border-amber-200 px-3 py-2 text-xs text-amber-950">
+    <div class="w-full max-w-3xl mx-auto flex flex-wrap items-center justify-between gap-1.5">
+      <div class="flex items-center gap-1.5">
+        <span class="bg-amber-600 text-white font-bold px-1.5 py-0.5 rounded text-[10px] shrink-0">NEW公開</span>
+        <span id="sale-banner-text" class="font-medium leading-tight"></span>
+      </div>
+      <span id="sale-banner-period" class="text-[11px] text-amber-800 font-bold shrink-0"></span>
+    </div>
+  </div>
+
+  <!-- ヘッダー -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="w-full max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center font-black text-xs shrink-0">LL</div>
+        <div class="min-w-0">
+          <div class="text-sm font-black tracking-tight text-slate-900 leading-none truncate">LIFEOPT LAB</div>
+          <div class="text-[11px] text-slate-500 mt-0.5 truncate">暮らし・家電の客観スペック検証ラボ</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <span class="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">更新日: 2026.12.01</span>
+        <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PR・広告掲載</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- スティッキーナビゲーション -->
+  <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="w-full max-w-3xl mx-auto px-2 sm:px-5 py-2">
+      <div class="grid grid-cols-3 gap-1.5">
+        <a href="#sec-databases" class="text-center py-1.5 px-2 rounded-md bg-slate-900 text-white text-[11px] font-bold truncate">1. 比較データベース一覧</a>
+        <a href="#sec-finder" class="text-center py-1.5 px-2 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">2. 用途別No.1横断検索</a>
+        <a href="#sec-policy" class="text-center py-1.5 px-2 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">3. 検証基準・運営方針</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- メインコンテナ（1カラム構成） -->
+  <main class="w-full max-w-3xl mx-auto px-3 sm:px-5 pt-4 space-y-6">
+
+    <!-- ヒーローセクション -->
+    <section class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+      <div class="bg-slate-900 text-white p-4 sm:p-6">
+        <div class="flex flex-wrap items-center gap-1.5 mb-2.5">
+          <span class="inline-block bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded">計88機種調査軸 → 用途別ベスト20台厳選</span>
+          <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">メーカー公式仕様・取説照合</span>
+          <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">実測検証・口コミ徹底分析</span>
+        </div>
+        <h1 class="text-lg sm:text-2xl font-black leading-snug tracking-tight">
+          LIFEOPT LAB｜買う前の仕様・口コミ徹底比較データベース
+        </h1>
+      </div>
+
+      <div class="p-4 sm:p-5 bg-white space-y-3">
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          「思ったより電気代が高い・置き場所に入らない・手入れが面倒」——家電購入後の後悔をゼロにするため、メーカー公式仕様・取扱説明書・第三者実測検証データ・EC口コミ傾向を徹底照合。3問診断・全機種比較表・電気代＆設置シミュレーターを備えた徹底比較データベースを公開しています。
+        </p>
+
+        <!-- 調査実績サマリーバー -->
+        <div class="grid grid-cols-3 gap-2 pt-1">
+          <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-2.5 text-center">
+            <div class="text-[10px] font-bold text-slate-500">公開カテゴリ</div>
+            <div class="text-base sm:text-lg font-black text-slate-900 mt-0.5">3<span class="text-xs font-bold ml-0.5">ジャンル</span></div>
+          </div>
+          <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-2.5 text-center">
+            <div class="text-[10px] font-bold text-slate-500">調査・照合対象</div>
+            <div class="text-base sm:text-lg font-black text-slate-900 mt-0.5">88<span class="text-xs font-bold ml-0.5">機種軸</span></div>
+          </div>
+          <div class="bg-amber-50 border border-amber-200/80 rounded-xl p-2.5 text-center">
+            <div class="text-[10px] font-bold text-amber-800">用途別厳選ベスト</div>
+            <div class="text-base sm:text-lg font-black text-amber-800 mt-0.5">20<span class="text-xs font-bold ml-0.5">モデル</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション1：公開中の徹底比較データベース一覧 -->
+    <section id="sec-databases" class="scroll-mt-20 space-y-4">
+      <div class="px-0.5">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 1 / COMPARISON DATABASES</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">1. 公開中の徹底比較データベース一覧</h2>
+        <p class="text-xs text-slate-500 mt-0.5">各データベース内に「3問パーソナル診断・スペック比較表・用途別詳細カルテ・電気代＆設置シミュレーター」を収録しています</p>
+      </div>
+
+      <div id="category-cards" class="space-y-4"></div>
+    </section>
+
+    <!-- セクション2：用途別No.1横断クイック検索 -->
+    <section id="sec-finder" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-3.5">
+      <div>
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 2 / CROSS-CATEGORY BEST PICKUP</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">2. 用途別No.1 横断クイック検索（全20機種）</h2>
+        <p class="text-xs text-slate-500 mt-0.5">カテゴリ絞り込みや悩みキーワード（例：脱衣所・寝室・静音・一人暮らし・大容量・1万円以下）で目的のベスト機種を探せます</p>
+      </div>
+
+      <!-- フィルタ＆検索ボックス -->
+      <div class="space-y-2">
+        <div class="flex flex-wrap gap-1.5" id="finder-tabs">
+          <button type="button" data-cat="all" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white">すべて（20）</button>
+          <button type="button" data-cat="heater" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">電気ヒーター（7）</button>
+          <button type="button" data-cat="humidifier" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">加湿器（7）</button>
+          <button type="button" data-cat="airfryer" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">ノンフライヤー（6）</button>
+        </div>
+
+        <div class="relative">
+          <input id="finder-search" type="text" placeholder="用途・悩みで検索（例：脱衣所、乾燥、静音、節電、ガラス、家族...）" class="w-full rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-amber-500 focus:outline-none px-3.5 py-2 text-xs text-slate-900" />
+        </div>
+      </div>
+
+      <div id="finder-count" class="text-[11px] font-bold text-slate-500"></div>
+      <div id="finder-list" class="space-y-2"></div>
+    </section>
+
+    <!-- セクション3：LIFEOPT LABの検証基準・調査ポリシー -->
+    <section id="sec-policy" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-4">
+      <div>
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 3 / METHODOLOGY & TRANSPARENCY</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">3. LIFEOPT LABの検証基準・調査ポリシー</h2>
+        <p class="text-xs text-slate-500 mt-0.5">主観的な「おすすめランキング」ではなく、購入前に確認すべき一次仕様と実測根拠を整理しています</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/80">
+          <div class="font-black text-slate-900 mb-1">1. メーカー公式仕様・取説の一次照合</div>
+          <p class="text-slate-700 leading-relaxed">消費電力・適用畳数（断熱条件）・運転音・本体寸法・手入れ頻度・消耗品コストを公式スペック表および取扱説明書ベースで照合しています。</p>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/80">
+          <div class="font-black text-slate-900 mb-1">2. 第三者実測データ＆口コミ傾向の分離</div>
+          <p class="text-slate-700 leading-relaxed">検証メディアの実測スコア（速暖性・安全性・静音性）と、EC・レビューサイトに頻出する「良い声／不満」を分けて記載しています。</p>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/80">
+          <div class="font-black text-slate-900 mb-1">3. 未確認項目は推測せず「未確認」と明記</div>
+          <p class="text-slate-700 leading-relaxed">メーカー公表値がない運転音や、販売店間で価格差が大きいモデル、未公表の仕様は推測で埋めず、確認日・出典とあわせて開示しています。</p>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/80">
+          <div class="font-black text-slate-900 mb-1">4. 強みだけでなく「弱点・落選理由」を開示</div>
+          <p class="text-slate-700 leading-relaxed">用途別No.1機種であっても弱点（重量・給水頻度・コンセント直挿し条件等）や、最後まで迷った対抗馬の落選理由まで明記しています。</p>
+        </div>
+      </div>
+
+      <div class="bg-amber-50/80 border border-amber-200 rounded-xl p-3 text-xs text-slate-700 leading-relaxed">
+        <strong class="text-amber-900">今後の公開予定テーマ：</strong>暮らし・日用品・季節家電を中心に、今後も「買う前の仕様・口コミ徹底比較データベース」を順次追加予定です。
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="w-full max-w-3xl mx-auto px-3 sm:px-5 mt-8 pt-5 border-t border-slate-200 text-xs text-slate-500 space-y-1.5">
+    <p class="font-bold text-slate-700">【広告表記・免責事項】</p>
+    <p>本サイト（LIFEOPT LAB）はプロモーション（アフィリエイト広告）を含みます。各データベースに掲載している税込価格・仕様は記載の調査日時点におけるメーカー公式情報および主要ECサイトの調査に基づく目安であり、最新の価格・在庫・キャンペーン適用条件は各販売ページにて必ずご確認ください。</p>
+    <p class="pt-1 text-slate-400">© 2026 LIFEOPT LAB All Rights Reserved.</p>
+  </footer>
+
+  <!-- データ＆ロジック（一括管理エリア） -->
+  <script>
+    const SITE_DATA = {
+      // お知らせ・セールバナー設定（endDateを過ぎると自動消灯）
+      saleConfig: {
+        enabled: true,
+        endDate: "2026-12-20",
+        text: "第3弾「電気ヒーター徹底比較データベース（全14機種調査・用途別ベスト7台）」を公開しました！",
+        periodLabel: "2026.12.01 最新版"
+      },
+
+      // 公開中データベース一覧（各ページのURLはデプロイ構成に合わせて変更可能）
+      categories: [
+        {
+          id: "heater",
+          vol: "VOL.03 / 最新公開",
+          updatedAt: "2026.12.01調査",
+          title: "電気ヒーター徹底比較データベース",
+          subtitle: "現行14機種調査 × YouTube実測リサーチ照合 → 用途別ベスト7台",
+          url: "./heater/",
+          surveyBadge: "現行14機種調査 → 用途別No.1 厳選7台",
+          summary: "温風（セラミック）・じんわり（オイル/MDH）・輻射（シーズ/グラファイト）・足元パネルの4方式14機種を徹底比較。脱衣所即暖・寝室静音・足元超省エネ（約124W）・子ども安全など7用途のNo.1と対抗馬4機種の落選理由まで収録。",
+          highlights: [
+            "3問パーソナル診断（使用場所・最優先性能・センサー条件）",
+            "全14機種スペック一覧表（方式フィルタ・出典リンク付き）",
+            "1ヶ月電気代＆初年度トータルコスト・設置環境適合診断"
+          ],
+          topPicksPreview: [
+            "脱衣所即暖：ダイニチ EF-P1200H（32dB・人感＋温度Wセンサー）",
+            "寝室静音：デロンギ ユニカルド RHJ65L0915（表面約60℃低温設計）",
+            "足元省エネ：NISSYO パネルヒーター（約124W・1時間約3.8円）"
+          ]
+        },
+        {
+          id: "humidifier",
+          vol: "VOL.02",
+          updatedAt: "2026.11.30調査",
+          title: "加湿器徹底比較データベース",
+          subtitle: "国内42機種調査軸 × 現行15機種公式仕様照合 → 用途別ベスト7台",
+          url: "./humidifier/",
+          surveyBadge: "国内42機種調査軸 → 厳選7台（7用途No.1）",
+          summary: "ハイブリッド式・気化式・スチーム式・超音波式の現行15機種を公式仕様で照合。リビング大容量・寝室静音・手入れ＆衛生（煮沸スチーム）・電気代の安さ・コスパ・子ども部屋安全など7用途のNo.1を厳選。",
+          highlights: [
+            "3問パーソナル診断（部屋の広さ・優先軸・手入れ許容度）",
+            "加湿方式4タイプの違い・手入れ頻度・電気代比較",
+            "木造/鉄筋の適用畳数＆ランニングコストシミュレーター"
+          ],
+          topPicksPreview: [
+            "リビング大容量：ダイニチ HD-LX1226",
+            "寝室静音・節電：パナソニック FE-KFW07",
+            "手入れ・衛生：象印 EE-DF50 ／ 子ども部屋：シャープ HV-T55-W"
+          ]
+        },
+        {
+          id: "airfryer",
+          vol: "VOL.01",
+          updatedAt: "2026.11.29調査",
+          title: "ノンフライヤー徹底比較データベース",
+          subtitle: "国内主要32機種調査 → 用途・世帯別の厳選ベスト6台",
+          url: "./nonfryer/",
+          surveyBadge: "国内32機種調査 → 最終厳選6台（選出率18.8%）",
+          summary: "「置き場所がない・洗うのが面倒」を防ぐため、公式仕様・取扱説明書の制約（壁コンセント直挿し・食洗機対応・本体奥行＋放熱スペース）と口コミを検証。家族大容量・ガラス容器・一人暮らし静音・スチーム調理などベスト6台を厳選。",
+          highlights: [
+            "3問パーソナル診断（世帯人数・優先機能・キッチン条件）",
+            "公式マニュアル・付属レシピの温度/時間/1回実容量早見表",
+            "1ヶ月電気代＆引き出し・放熱スペース込みキッチン奥行チェッカー"
+          ],
+          topPicksPreview: [
+            "家族大容量230℃：COSORI TurboBlaze 6.0L（CAF-DC601）",
+            "コスパ＆ガラス容器：ニトリ×エディオン 2.2L（XJ2G02 / 5,990円）",
+            "一人暮らし静音48dB：COSORI LITE 2L（CAF-LI211）"
+          ]
+        }
+      ],
+
+      // 横断検索用：全3カテゴリ・用途別ベスト20機種データ
+      allPicks: [
+        // 電気ヒーター（7）
+        { cat: "heater", catName: "電気ヒーター", badge: "リビング補助 No.1", name: "デロンギ マルチダイナミックヒーター MDHAA15WIFI-BK", price: "実売 55,400円〜", point: "10〜13畳・1500W・無風乾燥なし・スマホ遠隔操作で帰宅前ON", url: "./heater/#card-mdhaa15wifi", keywords: "リビング 全体 乾燥 スマホ wi-fi 10畳 13畳" },
+        { cat: "heater", catName: "電気ヒーター", badge: "脱衣所即暖 No.1", name: "ダイニチ セラミックファンヒーター EF-P1200H", price: "実売 15,955円", point: "1200W即暖・人感＋温度Wセンサー自動停止・強32dB最静音級・3年保証", url: "./heater/#card-ef-p1200h", keywords: "脱衣所 トイレ 洗面所 即暖 静音 人感センサー ヒートショック" },
+        { cat: "heater", catName: "電気ヒーター", badge: "足元・デスク下 No.1", name: "NISSYO 人感センサー付きパネルヒーター", price: "実売 5,480円", point: "約124W超省エネ（1時間約3.8円）・360度囲い・人感センサー自動OFF", url: "./heater/#card-nissyo-panel", keywords: "足元 デスク 在宅ワーク テレワーク 省エネ 電気代 1万円以下" },
+        { cat: "heater", catName: "電気ヒーター", badge: "寝室静音 No.1", name: "デロンギ ユニカルド オイルヒーター RHJ65L0915", price: "実売 41,300円〜", point: "無音・無風ゼロ風暖房・平均表面温度約60℃低温設計・24hタイマー", url: "./heater/#card-rhj65l0915", keywords: "寝室 静音 無音 乾燥 低温 やけど防止 10畳 13畳" },
+        { cat: "heater", catName: "電気ヒーター", badge: "省エネ・電気代 No.1", name: "コロナ コアヒート DH-1225R", price: "実売 29,650円", point: "遠赤シーズヒーター・ゆらぎ200W（約6.2円/h）・11段階調整・人感省エネ", url: "./heater/#card-dh-1225r", keywords: "省エネ 電気代 節電 遠赤外線 スポット 首振り" },
+        { cat: "heater", catName: "電気ヒーター", badge: "コスパ No.1", name: "山善 首振りセラミックファンヒーター DSF-MR12", price: "実売 5,977円", point: "約6,000円で自動首振り＋5段階室温センサー＋3段階出力・1.7kg軽量", url: "./heater/#card-dsf-mr12", keywords: "コスパ 安い 1万円以下 軽量 首振り 持ち運び" },
+        { cat: "heater", catName: "電気ヒーター", badge: "子ども・ペット安全 No.1", name: "シャープ 加湿セラミックファンヒーター HX-TK12", price: "楽天 18,980円（調査時24,800円）", point: "二重安全転倒OFF・チャイルドロック・S-JET認証・最大650mL/h加湿", url: "./heater/#card-hx-tk12", keywords: "子ども ペット 安全 チャイルドロック 加湿 乾燥対策 転倒" },
+
+        // 加湿器（7）
+        { cat: "humidifier", catName: "加湿器", badge: "リビング・大容量 No.1", name: "ダイニチ ハイブリッド式加湿器 HD-LX1226", price: "調査時掲載価格", point: "広いリビングを一気に加湿するハイパワーハイブリッド式・カンタン取替えトレイ", url: "./humidifier/", keywords: "リビング 大容量 広い部屋 ハイブリッド パワフル" },
+        { cat: "humidifier", catName: "加湿器", badge: "寝室静音・電気代 No.1", name: "パナソニック 気化式加湿器 FE-KFW07", price: "調査時掲載価格", point: "静音性と電気代の安さを両立するDCモーター気化式・寝室に最適", url: "./humidifier/", keywords: "寝室 静音 電気代 省エネ 気化式 節電" },
+        { cat: "humidifier", catName: "加湿器", badge: "一人暮らし・小型 No.1", name: "アイリスオーヤマ オヤスミスト AHM-MHU40A", price: "調査時掲載価格", point: "ワンルーム・デスク周りに置きやすいコンパクト設計", url: "./humidifier/", keywords: "一人暮らし 小型 コンパクト ワンルーム 寝室" },
+        { cat: "humidifier", catName: "加湿器", badge: "手入れ・衛生 No.1", name: "象印 スチーム式加湿器 EE-DF50", price: "調査時掲載価格", point: "フィルターなし広口容器でクエン酸洗浄だけ・沸騰スチームで衛生的", url: "./humidifier/", keywords: "手入れ 掃除 衛生 スチーム フィルターなし カビ防止" },
+        { cat: "humidifier", catName: "加湿器", badge: "コスパ No.1", name: "SwitchBot スマート加湿器 W3902300", price: "調査時掲載価格", point: "アプリ連携・自動湿度管理に対応した高コスパモデル", url: "./humidifier/", keywords: "コスパ 安い スマホ アプリ 自動" },
+        { cat: "humidifier", catName: "加湿器", badge: "デザイン No.1", name: "バルミューダ Rain ERN-1100SD", price: "調査時掲載価格", point: "上から直接注水できる壺型デザインと気化式の清潔な加湿", url: "./humidifier/", keywords: "デザイン おしゃれ 気化式 リビング" },
+        { cat: "humidifier", catName: "加湿器", badge: "子ども部屋・ペット No.1", name: "シャープ プラズマクラスター加湿器 HV-T55-W", price: "調査時掲載価格", point: "チャイルドロック・転倒対策とプラズマクラスター搭載の安心設計", url: "./humidifier/", keywords: "子ども ペット 安全 チャイルドロック" },
+
+        // ノンフライヤー（6）
+        { cat: "airfryer", catName: "ノンフライヤー", badge: "家族大容量・230℃ No.1", name: "COSORI TurboBlaze 6.0L（CAF-DC601）", price: "19,980円（税込）", point: "6.0L大容量（2〜8人）・30〜230℃高火力＆発酵対応・食洗機OK", url: "./nonfryer/#card-family", keywords: "家族 大容量 作り置き 4人 発酵 食洗機 高火力" },
+        { cat: "airfryer", catName: "ノンフライヤー", badge: "コスパ・ガラス容器 No.1", name: "ニトリ×エディオン 2.2L（XJ2G02）", price: "5,990円（税込）", point: "5,990円の低価格×透明ガラス製トレイで中身を見ながら調理可能", url: "./nonfryer/#card-glass", keywords: "コスパ 安い 1万円以下 ガラス 中が見える 一人暮らし" },
+        { cat: "airfryer", catName: "ノンフライヤー", badge: "総菜温め・カリッと No.1", name: "ティファール エアフライヤー 6L（EY8228J0）", price: "25,800円（税込）", point: "赤外線×熱風＋230℃×2分クリスピー仕上げで総菜の衣がサクッと復活", url: "./nonfryer/#card-crispy", keywords: "総菜 温め直し カリッと サクッと 6L 大容量" },
+        { cat: "airfryer", catName: "ノンフライヤー", badge: "一人暮らし・静音48dB No.1", name: "COSORI LITE 2L（CAF-LI211）", price: "8,980円（税込）", point: "公表騒音48dB最小クラス・A4設置サイズ・食洗機対応・1万円以下", url: "./nonfryer/#card-solo", keywords: "一人暮らし 静音 コンパクト 省スペース 1万円以下 食洗機" },
+        { cat: "airfryer", catName: "ノンフライヤー", badge: "スチーム調理 No.1", name: "レコルト ハイスチーム（RAO-3）", price: "29,700円（税込）", point: "本格ボイラー式スチーム搭載で蒸し料理・ハンバーグ・パンをしっとり仕上げ", url: "./nonfryer/#card-steam", keywords: "スチーム 蒸し しっとり パン リベイク" },
+        { cat: "airfryer", catName: "ノンフライヤー", badge: "比較基準・1万円以下大容量", name: "山善 エアフライヤー 4.5L（YAH-AC120）", price: "9,790円（税込）", point: "1万円以下で4.5L大容量・シンプル2ダイヤル操作の中立比較基準モデル", url: "./nonfryer/#card-standard", keywords: "1万円以下 大容量 4.5L シンプル コスパ" }
+      ]
+    };
+
+    // 1. お知らせバナー自動消灯ロジック
+    function initSaleBanner() {
+      const cfg = SITE_DATA.saleConfig;
+      if (!cfg || !cfg.enabled) return;
+      const now = new Date();
+      const end = new Date(cfg.endDate + "T23:59:59+09:00");
+      if (now <= end) {
+        const banner = document.getElementById("sale-banner");
+        document.getElementById("sale-banner-text").textContent = cfg.text;
+        document.getElementById("sale-banner-period").textContent = cfg.periodLabel;
+        banner.classList.remove("hidden");
+      }
+    }
+
+    // 2. カテゴリ別データベースカード描画
+    function renderCategoryCards() {
+      const container = document.getElementById("category-cards");
+      container.innerHTML = SITE_DATA.categories.map((c, idx) => `
+        <article class="bg-white rounded-2xl border ${idx === 0 ? "border-amber-300" : "border-slate-200"} p-4 sm:p-5 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-1.5">
+              <span class="inline-block ${idx === 0 ? "bg-amber-600 text-white" : "bg-slate-900 text-white"} text-[10px] font-black px-2 py-0.5 rounded">${c.vol}</span>
+              <span class="inline-block bg-amber-100 text-amber-900 text-[10px] font-bold px-2 py-0.5 rounded">${c.surveyBadge}</span>
+            </div>
+            <span class="text-[11px] font-bold text-slate-400">${c.updatedAt}</span>
+          </div>
+
+          <h3 class="text-base sm:text-xl font-black text-slate-900 leading-snug">
+            <a href="${c.url}" class="hover:text-amber-800 transition">${c.title}</a>
+          </h3>
+          <div class="text-xs font-bold text-amber-800 mt-0.5">${c.subtitle}</div>
+
+          <p class="mt-2.5 text-xs text-slate-700 leading-relaxed">${c.summary}</p>
+
+          <div class="mt-3 bg-slate-50 rounded-xl p-3 border border-slate-200/80 space-y-2">
+            <div>
+              <div class="text-[10px] font-black text-slate-500 mb-1">収録機能・ツール</div>
+              <ul class="space-y-1 text-xs text-slate-700">
+                ${c.highlights.map(h => `<li class="flex items-start gap-1.5"><span class="text-amber-600 font-black">✓</span><span>${h}</span></li>`).join("")}
+              </ul>
+            </div>
+            <div class="pt-2 border-t border-slate-200/80">
+              <div class="text-[10px] font-black text-slate-500 mb-1">代表的な用途別No.1ピックアップ</div>
+              <ul class="space-y-0.5 text-[11px] text-slate-600">
+                ${c.topPicksPreview.map(p => `<li>・${p}</li>`).join("")}
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-3.5">
+            <a href="${c.url}" class="block w-full text-center py-2.5 px-4 rounded-xl ${idx === 0 ? "bg-amber-600 hover:bg-amber-700" : "bg-slate-900 hover:bg-slate-800"} text-white font-black text-xs sm:text-sm shadow-sm transition">
+              ${c.title}を開く（診断・比較表を見る） →
+            </a>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    // 3. 横断クイック検索ロジック
+    let activeFinderCat = "all";
+
+    function renderFinderList() {
+      const q = (document.getElementById("finder-search").value || "").trim().toLowerCase();
+      const filtered = SITE_DATA.allPicks.filter(item => {
+        const catOk = activeFinderCat === "all" || item.cat === activeFinderCat;
+        if (!catOk) return false;
+        if (!q) return true;
+        const haystack = `${item.catName} ${item.badge} ${item.name} ${item.point} ${item.keywords}`.toLowerCase();
+        return q.split(/\s+/).every(token => haystack.includes(token));
+      });
+
+      document.getElementById("finder-count").textContent = `該当件数：${filtered.length}件`;
+      const listEl = document.getElementById("finder-list");
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = `<div class="bg-slate-50 rounded-xl p-4 text-center text-xs text-slate-500 border border-slate-200">一致する機種が見つかりませんでした。別のキーワードでお試しください。</div>`;
+        return;
+      }
+
+      listEl.innerHTML = filtered.map(item => `
+        <div class="bg-slate-50 hover:bg-amber-50/40 rounded-xl p-3 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 transition">
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-1.5 mb-1">
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-900 text-white">${item.catName}</span>
+              <span class="text-[10px] font-black px-2 py-0.5 rounded bg-amber-100 text-amber-900">${item.badge}</span>
+              <span class="text-[11px] font-bold text-amber-800">${item.price}</span>
+            </div>
+            <div class="text-xs sm:text-sm font-black text-slate-900">${item.name}</div>
+            <p class="text-xs text-slate-600 mt-0.5 leading-snug">${item.point}</p>
+          </div>
+          <a href="${item.url}" class="shrink-0 text-center py-2 px-3 rounded-lg bg-white hover:bg-slate-900 text-slate-800 hover:text-white border border-slate-300 hover:border-slate-900 text-xs font-bold transition">
+            詳細カルテへ →
+          </a>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".finder-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        activeFinderCat = tab.dataset.cat;
+        document.querySelectorAll(".finder-tab").forEach(t => {
+          t.classList.remove("bg-slate-900", "text-white");
+          t.classList.add("bg-slate-100", "text-slate-700");
+        });
+        tab.classList.remove("bg-slate-100", "text-slate-700");
+        tab.classList.add("bg-slate-900", "text-white");
+        renderFinderList();
+      });
+    });
+
+    document.getElementById("finder-search").addEventListener("input", renderFinderList);
+
+    // 初期化
+    initSaleBanner();
+    renderCategoryCards();
+    renderFinderList();
+  </script>
 </body>
 </html>
