@@ -441,9 +441,9 @@
         activeFinderCat = tab.dataset.cat;
         document.querySelectorAll(".finder-tab").forEach(t => {
           t.classList.remove("bg-slate-900", "text-white");
-          t.classList.add("bg-slate-100", "text-slate-700");
+          t.classList.add("bg-slate-100", "text-slate-700", "hover:bg-slate-200");
         });
-        tab.classList.remove("bg-slate-100", "text-slate-700");
+        tab.classList.remove("bg-slate-100", "text-slate-700", "hover:bg-slate-200");
         tab.classList.add("bg-slate-900", "text-white");
         renderFinderList();
       });
