@@ -51,7 +51,7 @@
         </div>
       </div>
       <div class="flex items-center gap-1.5 shrink-0">
-        <span class="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">更新日: 2026.12.01</span>
+        <span class="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">更新日: 2026.12.02</span>
         <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PR・広告掲載</span>
       </div>
     </div>
@@ -75,7 +75,7 @@
     <section class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
       <div class="bg-slate-900 text-white p-4 sm:p-6">
         <div class="flex flex-wrap items-center gap-1.5 mb-2.5">
-          <span class="inline-block bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded">計88機種調査軸 → 用途別ベスト20台厳選</span>
+          <span class="inline-block bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded">計4カテゴリ調査 → 用途別ベスト27品厳選</span>
           <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">メーカー公式仕様・取説照合</span>
           <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">実測検証・口コミ徹底分析</span>
         </div>
@@ -93,7 +93,7 @@
         <div class="grid grid-cols-3 gap-2 pt-1">
           <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-2.5 text-center">
             <div class="text-[10px] font-bold text-slate-500">公開カテゴリ</div>
-            <div class="text-base sm:text-lg font-black text-slate-900 mt-0.5">3<span class="text-xs font-bold ml-0.5">ジャンル</span></div>
+            <div class="text-base sm:text-lg font-black text-slate-900 mt-0.5">4<span class="text-xs font-bold ml-0.5">ジャンル</span></div>
           </div>
           <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-2.5 text-center">
             <div class="text-[10px] font-bold text-slate-500">調査・照合対象</div>
@@ -101,7 +101,7 @@
           </div>
           <div class="bg-amber-50 border border-amber-200/80 rounded-xl p-2.5 text-center">
             <div class="text-[10px] font-bold text-amber-800">用途別厳選ベスト</div>
-            <div class="text-base sm:text-lg font-black text-amber-800 mt-0.5">20<span class="text-xs font-bold ml-0.5">モデル</span></div>
+            <div class="text-base sm:text-lg font-black text-amber-800 mt-0.5">27<span class="text-xs font-bold ml-0.5">商品</span></div>
           </div>
         </div>
       </div>
@@ -122,21 +122,22 @@
     <section id="sec-finder" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-3.5">
       <div>
         <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 2 / CROSS-CATEGORY BEST PICKUP</span>
-        <h2 class="text-base sm:text-lg font-black text-slate-900">2. 用途別No.1 横断クイック検索（全20機種）</h2>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">2. 用途別No.1 横断クイック検索（全27品）</h2>
         <p class="text-xs text-slate-500 mt-0.5">カテゴリ絞り込みや悩みキーワード（例：脱衣所・寝室・静音・一人暮らし・大容量・1万円以下）で目的のベスト機種を探せます</p>
       </div>
 
       <!-- フィルタ＆検索ボックス -->
       <div class="space-y-2">
         <div class="flex flex-wrap gap-1.5" id="finder-tabs">
-          <button type="button" data-cat="all" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white">すべて（20）</button>
+          <button type="button" data-cat="all" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white">すべて（27）</button>
+          <button type="button" data-cat="winter_care" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">乾燥・防寒グッズ（7）</button>
           <button type="button" data-cat="heater" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">電気ヒーター（7）</button>
           <button type="button" data-cat="humidifier" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">加湿器（7）</button>
           <button type="button" data-cat="airfryer" class="finder-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200">ノンフライヤー（6）</button>
         </div>
 
         <div class="relative">
-          <input id="finder-search" type="text" placeholder="用途・悩みで検索（例：脱衣所、乾燥、静音、節電、ガラス、家族...）" class="w-full rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-amber-500 focus:outline-none px-3.5 py-2 text-xs text-slate-900" />
+          <input id="finder-search" type="text" placeholder="用途・悩みで検索（例：脱衣所、乾燥、ひび、カイロ、インナー、静音...）" class="w-full rounded-xl border border-slate-300 bg-slate-50 focus:bg-white focus:border-amber-500 focus:outline-none px-3.5 py-2 text-xs text-slate-900" />
         </div>
       </div>
 
@@ -192,8 +193,8 @@
       saleConfig: {
         enabled: true,
         endDate: "2026-12-20",
-        text: "第3弾「電気ヒーター徹底比較データベース（全14機種調査・用途別ベスト7台）」を公開しました！",
-        periodLabel: "2026.12.01 最新版"
+        text: "第4弾「乾燥・防寒グッズ徹底比較データベース（保湿ケア・カイロ・無縫製インナー ベスト7選）」を公開しました！",
+        periodLabel: "2026.12.02 最新版"
       },
 
       // 公開中データベース一覧（各ページのURLはデプロイ構成に合わせて変更可能）
@@ -219,8 +220,28 @@
           ]
         },
         {
+          id: "winter_care",
+          vol: "VOL.04 / 最新公開",
+          updatedAt: "2026.12.02調査",
+          title: "乾燥・防寒グッズ徹底比較データベース",
+          subtitle: "保湿ケア（手・唇・全身）・使い捨てカイロ・無縫製インナー → 用途別ベスト7選",
+          url: "./winter_care/",
+          surveyBadge: "第三者検証・公式仕様照合 → 用途別ベスト7選",
+          summary: "「ベタついて仕事にならない・すぐ冷える・縫い目がチクチクする」を防ぐため、医薬部外品・化粧品の役割の違いやマイベスト実測値、カイロの持続時間・1個単価＋送料、無縫製インナーの型番差を検証。ドラッグストア同梱まとめ買い＆カイロコスト試算付き。",
+          highlights: [
+            "3問パーソナル診断（冬の悩み・重視ポイント・買い方＆シーン）",
+            "ドラッグストア同梱まとめ買いガイド（送料無料ライン対策）",
+            "カイロ1シーズンコスト試算＆同梱送料シミュレーター"
+          ],
+          topPicksPreview: [
+            "ひび・あかぎれケア：ユースキン 120g（指定医薬部外品・1,078円）",
+            "日中手肌ケア：Neutrogena ハンドクリーム 50g（約200回分・575円）",
+            "防寒インナー：グンゼ キレイラボ 完全無縫製 KL9846B（2,640円）"
+          ]
+        },
+        {
           id: "heater",
-          vol: "VOL.03 / 最新公開",
+          vol: "VOL.03",
           updatedAt: "2026.12.01調査",
           title: "電気ヒーター徹底比較データベース",
           subtitle: "現行14機種調査 × YouTube実測リサーチ照合 → 用途別ベスト7台",
@@ -280,8 +301,16 @@
         }
       ],
 
-      // 横断検索用：全3カテゴリ・用途別ベスト20機種データ
+      // 横断検索用：全4カテゴリ・用途別ベスト27商品データ
       allPicks: [
+        // 乾燥・防寒グッズ（7）
+        { cat: "winter_care", catName: "乾燥・防寒グッズ", badge: "ひび・あかぎれ No.1", name: "ユースキン 120gボトル（指定医薬部外品）", price: "1,078円（リンク作成時点）", point: "有効成分4種＋ビタミンC・ヒアルロン酸配合で「ひび、あかぎれ、しもやけを治す」", url: "./winter_care/#card-yuskin", keywords: "手荒れ ひび あかぎれ しもやけ 医薬部外品 ユースキン 保湿" },
+        { cat: "winter_care", catName: "乾燥・防寒グッズ", badge: "日中・仕事中ハンドケア No.1", name: "Neutrogena インテンスリペア ハンドクリーム 50g", price: "575円（リンク作成時点）", point: "無香料・純度99%グリセリン・約200回分でベタつきにくく仕事中も快適", url: "./winter_care/#card-neutrogena_hand", keywords: "ハンドクリーム 無香料 ベタつかない 仕事中 デスク 乾燥" },
+        { cat: "winter_care", catName: "乾燥・防寒グッズ", badge: "唇の乾燥ケア No.1", name: "ユリアージュ モイストリップ 無香料 4g", price: "762円（リンク作成時点）", point: "マイベスト25商品総合1位（★4.93）・塗布3時間後も潤いキープ・斜めカット", url: "./winter_care/#card-uriage", keywords: "リップクリーム 唇 乾燥 無香料 ユリアージュ 保湿" },
+        { cat: "winter_care", catName: "乾燥・防寒グッズ", badge: "顔・全身保湿 No.1", name: "Neutrogena インテンスリペア CICA高保湿クリーム 200g", price: "2,687円（リンク作成時点）", point: "マイベスト48商品検証1位（水分増加量5.00）・顔も体も1個で完結の時短ケア", url: "./winter_care/#card-neutrogena_cica", keywords: "ボディクリーム 全身 顔 CICA 乾燥肌 大容量 時短" },
+        { cat: "winter_care", catName: "乾燥・防寒グッズ", badge: "貼るカイロ No.1", name: "興和 ホッカイロ 貼るレギュラー 10個入", price: "298円（リンク作成時点）", point: "平均53℃・最高64℃・持続14時間のロング設計で1個約29.8円の高コスパ", url: "./winter_care/#card-hokkairo", keywords: "カイロ 貼る 14時間 防寒 冷え 通勤 コスパ" },
+        { cat: "winter_care", catName: "乾燥・防寒グッズ", badge: "足元の冷え No.1", name: "エステー オンパックス 貼るくつ下用 15足入", price: "1,080円（リンク作成時点）", point: "靴内平均36℃・持続9時間・薄型3列粘着＆消臭機能で立ち仕事や外回りに最適", url: "./winter_care/#card-onpax", keywords: "足元 冷え くつ下用 カイロ オンパックス 消臭 外回り" },
+        { cat: "winter_care", catName: "乾燥・防寒グッズ", badge: "防寒インナー No.1", name: "グンゼ キレイラボ 完全無縫製 8分袖ウォーマー KL9846B", price: "2,640円（リンク作成時点）", point: "縫い糸・タグなしの完全無縫製＋保湿加工＋吸湿発熱でチクチク・着ぶくれを防止", url: "./winter_care/#card-gunze_kl9846b", keywords: "防寒 インナー 肌着 無縫製 チクチク 乾燥肌 キレイラボ グンゼ" },
         // 電気ヒーター（7）
         { cat: "heater", catName: "電気ヒーター", badge: "リビング補助 No.1", name: "デロンギ マルチダイナミックヒーター MDHAA15WIFI-BK", price: "実売 55,400円〜", point: "10〜13畳・1500W・無風乾燥なし・スマホ遠隔操作で帰宅前ON", url: "./heater/#card-mdhaa15wifi", keywords: "リビング 全体 乾燥 スマホ wi-fi 10畳 13畳" },
         { cat: "heater", catName: "電気ヒーター", badge: "脱衣所即暖 No.1", name: "ダイニチ セラミックファンヒーター EF-P1200H", price: "実売 15,955円", point: "1200W即暖・人感＋温度Wセンサー自動停止・強32dB最静音級・3年保証", url: "./heater/#card-ef-p1200h", keywords: "脱衣所 トイレ 洗面所 即暖 静音 人感センサー ヒートショック" },
