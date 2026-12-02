@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026年12月 楽天スーパーSALE＆冬家電 お得情報徹底検証データベース｜LIFEOPT LAB</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #F4F6F9;
+      color: #0F172A;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+    .highlight-pulse {
+      animation: pulseBorder 2.4s ease-out;
+      border-color: #D97706 !important;
+      box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.25) !important;
+    }
+    @keyframes pulseBorder {
+      0% { transform: scale(1.01); }
+      100% { transform: scale(1); }
+    }
+    .official-widget-box img {
+      max-height: 140px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      margin: 0 auto;
+      display: block;
+    }
+    details > summary {
+      list-style: none;
+    }
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+    details[open] .chevron-icon {
+      transform: rotate(180deg);
+    }
+    .table-scroll::-webkit-scrollbar {
+      height: 5px;
+    }
+    .table-scroll::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased pb-14">
+
+  <!-- 自動消灯式セールバナー（endDateを過ぎると自動で非表示） -->
+  <div id="sale-banner" class="hidden bg-amber-50 border-b border-amber-200 px-3 py-2 text-xs text-amber-950">
+    <div class="w-full max-w-3xl mx-auto flex flex-wrap items-center justify-between gap-1.5">
+      <div class="flex items-center gap-1.5">
+        <span class="bg-amber-600 text-white font-bold px-1.5 py-0.5 rounded text-[10px] shrink-0">SALE開催情報</span>
+        <span id="sale-banner-text" class="font-medium leading-tight"></span>
+      </div>
+      <span id="sale-banner-period" class="text-[11px] text-amber-800 font-bold shrink-0"></span>
+    </div>
+  </div>
+
+  <!-- ヘッダー -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="w-full max-w-3xl mx-auto px-3 sm:px-5 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-8 h-8 rounded-lg bg-slate-900 text-white flex items-center justify-center font-black text-xs shrink-0">LL</div>
+        <div class="min-w-0">
+          <div class="text-sm font-black tracking-tight text-slate-900 leading-none truncate">LIFEOPT LAB</div>
+          <div class="text-[11px] text-slate-500 mt-0.5 truncate">暮らし・家電の客観スペック検証ラボ</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-1.5 shrink-0">
+        <span class="text-[10px] font-bold bg-slate-100 text-slate-700 px-2 py-0.5 rounded">調査日: 2026.12.02</span>
+        <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-2 py-0.5 rounded">PR・広告掲載</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- スティッキーナビゲーション -->
+  <nav class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="w-full max-w-3xl mx-auto px-2 sm:px-5 py-2">
+      <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5">
+        <a href="#sec-diagnosis" class="text-center py-1.5 px-1 rounded-md bg-slate-900 text-white text-[11px] font-bold truncate">1. 3問診断</a>
+        <a href="#sec-compare" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">2. 実勢比較表</a>
+        <a href="#sec-lineup" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">3. 厳選7商品</a>
+        <a href="#sec-modes" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">4. 攻略・冬軸</a>
+        <a href="#sec-simulator" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">5. 実質額試算</a>
+        <a href="#sec-safety" class="text-center py-1.5 px-1 rounded-md bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold truncate">6. 注意・未確認</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- メインコンテナ（1カラム構成） -->
+  <main class="w-full max-w-3xl mx-auto px-3 sm:px-5 pt-4 space-y-6">
+
+    <!-- ヒーローセクション -->
+    <section class="rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-white">
+      <div class="bg-slate-900 text-white p-4 sm:p-6">
+        <div class="flex flex-wrap items-center gap-1.5 mb-2.5">
+          <span class="inline-block bg-amber-500 text-slate-950 text-[11px] font-black px-2.5 py-0.5 rounded">楽天スーパーSALE 12/4 20:00〜12/11 1:59</span>
+          <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">価格.com最安・実勢価格照合済み</span>
+          <span class="inline-block bg-slate-800 text-slate-200 border border-slate-700 text-[11px] font-bold px-2.5 py-0.5 rounded">見かけの半額を排除</span>
+        </div>
+        <h1 class="text-lg sm:text-2xl font-black leading-snug tracking-tight">
+          2026年12月 楽天スーパーSALE＆冬家電 お得情報徹底検証データベース
+        </h1>
+      </div>
+
+      <div class="p-4 sm:p-5 bg-white">
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          「半額表示に飛びついたら、実は普段の実売価格と大差なかった」そんなセールの罠をゼロに。9月回スーパーSALEの追跡データ（実質値引き約18〜38%）を踏まえ、価格.com等の実勢価格から「本当に安くなっている季節・暮らし家電」だけを厳選し、割高リンクの注意点まで正直に検証しました。
+        </p>
+
+        <!-- 自作比較スライド画像枠（URL設定時のみ自動表示） -->
+        <div id="hero-slide-wrapper" class="hidden mt-4 bg-slate-50 border border-slate-200 rounded-xl p-3 text-center">
+          <img id="hero-slide-img" src="" alt="楽天スーパーSALE実質値引き比較まとめ" class="max-h-72 mx-auto rounded object-contain" />
+          <p class="text-[11px] text-slate-500 mt-1.5">▲ 実勢価格vsセール価格比較スライド（LIFEOPT LAB作成）</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション1：3問パーソナル診断 -->
+    <section id="sec-diagnosis" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20">
+      <div class="mb-3.5">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 1 / PERSONAL DIAGNOSIS</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">1. 3問お得アイテム診断</h2>
+        <p class="text-xs text-slate-500 mt-0.5">探しているジャンルと買い方を選ぶと、今狙うべきベスト1位と次点2位を自動判定します</p>
+      </div>
+
+      <div class="space-y-3">
+        <!-- Q1 -->
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+          <div class="text-xs font-bold text-slate-800 mb-2">Q1. いま検討している家電ジャンル</div>
+          <div class="grid grid-cols-3 gap-1.5" id="q1-group">
+            <button type="button" data-q="q1" data-val="kitchen" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-slate-900 border border-slate-900 text-white">調理家電・目玉</button>
+            <button type="button" data-q="q1" data-val="winter" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">加湿器・ヒーター</button>
+            <button type="button" data-q="q1" data-val="clean" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">掃除機・大掃除</button>
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+          <div class="text-xs font-bold text-slate-800 mb-2">Q2. お得さの優先基準</div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5" id="q2-group">
+            <button type="button" data-q="q2" data-val="real_discount" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-slate-900 border border-slate-900 text-white">実勢最安からの割引幅</button>
+            <button type="button" data-q="q2" data-val="steady_drop" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">確実な実売値下がり</button>
+            <button type="button" data-q="q2" data-val="under10k" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">1万円以下の手頃さ</button>
+            <button type="button" data-q="q2" data-val="highend" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">上位機の半額枠狙い</button>
+            <button type="button" data-q="q2" data-val="safety" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">子ども・乾燥対策</button>
+            <button type="button" data-q="q2" data-val="point" class="diag-btn py-2 px-2 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">ポイント・クーポン併用</button>
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="bg-slate-50 rounded-xl p-3 border border-slate-200/80">
+          <div class="text-xs font-bold text-slate-800 mb-2">Q3. 購入スタンス</div>
+          <div class="grid grid-cols-3 gap-1.5" id="q3-group">
+            <button type="button" data-q="q3" data-val="time_sale" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-slate-900 border border-slate-900 text-white">30分限定枠も狙う</button>
+            <button type="button" data-q="q3" data-val="no_rush" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">買える通常在庫重視</button>
+            <button type="button" data-q="q3" data-val="price_watch" class="diag-btn py-2 px-1.5 rounded-lg text-xs font-bold text-center bg-white border border-slate-300 text-slate-700">最安ショップ比較派</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 診断結果表示エリア -->
+      <div id="diag-result" class="mt-4 space-y-2.5"></div>
+    </section>
+
+    <!-- セクション2：実勢価格 vs セール価格 横断比較表 -->
+    <section id="sec-compare" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20">
+      <div class="mb-3">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 2 / REAL PRICE MATRIX</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">2. セール価格 vs 実勢価格 横断比較表</h2>
+        <p class="text-xs text-slate-500 mt-0.5">※元値ではなく「価格.com等の実勢最安値」と比較した本音のお得度判定（タップで詳細カルテへ）</p>
+      </div>
+
+      <div class="overflow-x-auto table-scroll border border-slate-200 rounded-xl">
+        <table class="w-full text-left border-collapse min-w-[740px] text-xs">
+          <thead>
+            <tr class="bg-slate-900 text-white">
+              <th class="p-2.5 font-bold">カテゴリ / 機種名</th>
+              <th class="p-2.5 font-bold">セール・注目価格</th>
+              <th class="p-2.5 font-bold">市場実勢（比較元）</th>
+              <th class="p-2.5 font-bold">実質値引き・評価</th>
+              <th class="p-2.5 font-bold">販売枠・条件</th>
+            </tr>
+          </thead>
+          <tbody id="compare-tbody" class="divide-y divide-slate-200 bg-white"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- セクション3：厳選7商品 詳細カルテ（1カラム縦積み） -->
+    <section id="sec-lineup" class="scroll-mt-20 space-y-4">
+      <div class="px-0.5">
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 3 / CURATED DEALS</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">3. 実勢照合済み 注目7商品 詳細カルテ</h2>
+        <p class="text-xs text-slate-500 mt-0.5">本物の値下げ商品から、割高注意の既存掲載商品まで検証結果を整理しています</p>
+      </div>
+
+      <div id="cards-container" class="space-y-4"></div>
+    </section>
+
+    <!-- セクション4：楽天スーパーSALE「3つの半額」＆冬トレンド・節電早見表 -->
+    <section id="sec-modes" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-4">
+      <div>
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 4 / SALE MECHANICS & WINTER TRENDS</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">4. 楽天スーパーSALE攻略＆2026冬トレンド早見表</h2>
+        <p class="text-xs text-slate-500 mt-0.5">「半額」3種類の仕組みと、今冬伸びているピンポイント暖房の相場観です</p>
+      </div>
+
+      <!-- タブ切り替え -->
+      <div class="flex flex-wrap gap-1.5" id="guide-tabs"></div>
+
+      <!-- 選択タブの要点 -->
+      <div id="guide-tip" class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-slate-800 leading-relaxed"></div>
+
+      <!-- コンテンツリスト -->
+      <div id="guide-list" class="space-y-2.5"></div>
+
+      <!-- スーパーSALE攻略タイムライン -->
+      <div class="pt-3 border-t border-slate-200 space-y-2">
+        <div class="text-xs font-black text-slate-900">⏱️ 買い逃しを防ぐ「スーパーSALE攻略タイムライン」</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="font-black text-amber-800">① 事前準備（〜12/4 19:59）</span>
+              <span class="text-[10px] font-bold bg-white border border-slate-200 px-1.5 py-0.5 rounded">今すぐ</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">買いまわり事前エントリー（受付中）と、開始2時間限定クーポン（最大50%OFF）の事前獲得・お気に入り登録を済ませる。</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="font-black text-slate-900">② 先行セール（12/3 20:00〜）</span>
+              <span class="text-[10px] font-bold bg-amber-100 text-amber-900 px-1.5 py-0.5 rounded">楽天モバイル</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">楽天モバイル対象プラン利用者は1日前倒しでセール価格で購入可能。通常値下げ品の在庫確保に有効。</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="font-black text-amber-800">③ 初日勝負（12/4 20:00〜）</span>
+              <span class="text-[10px] font-bold bg-rose-100 text-rose-800 px-1.5 py-0.5 rounded">最重要枠</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">20:00にタイガー炊飯器枠（〜20:29）と象印EQ-HM30・DEEBOT等の時刻が公開。20:00〜21:59は開始2hクーポン、22:30〜はDyson枠。</p>
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200">
+            <div class="flex items-center justify-between gap-1 mb-1">
+              <span class="font-black text-slate-900">④ 5と0の日（12/5・12/10）</span>
+              <span class="text-[10px] font-bold bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded">ポイント狙い</span>
+            </div>
+            <p class="text-slate-700 leading-relaxed">シャープ HX-TK12やダイニチ HD-LX1226など通常在庫で買える定番品は、5と0のつく日＋買いまわりで実質額を最大化。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション5：実質負担額（買いまわり＋クーポン）＆冬家電電気代シミュレーター -->
+    <section id="sec-simulator" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-4">
+      <div>
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 5 / POINT & COST SIMULATOR</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">5. 買いまわり実質負担額＆電気代チェック</h2>
+      </div>
+
+      <!-- 楽天スーパーSALE実質価格シミュレーター -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2.5">🛒 買いまわり＆家電まつりクーポン 実質価格シミュレーター</div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-3">
+          <div>
+            <label for="sim-price" class="block text-xs font-bold text-slate-700 mb-1">購入予定額（税込）</label>
+            <input id="sim-price" type="number" value="40124" min="1000" max="300000" step="100" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-black text-slate-900" />
+          </div>
+          <div>
+            <label for="sim-shops" class="block text-xs font-bold text-slate-700 mb-1">買いまわり店舗数（1〜10）</label>
+            <select id="sim-shops" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800">
+              <option value="1">1ショップ（+0倍）</option>
+              <option value="3">3ショップ（+2倍）</option>
+              <option value="5" selected>5ショップ（+4倍）</option>
+              <option value="7">7ショップ（+6倍）</option>
+              <option value="10">10ショップ（+9倍・上限10倍）</option>
+            </select>
+          </div>
+          <div>
+            <label for="sim-coupon" class="block text-xs font-bold text-slate-700 mb-1">家電まつりクーポン適用</label>
+            <select id="sim-coupon" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800">
+              <option value="auto" selected>金額に応じ自動判定</option>
+              <option value="none">クーポンなし（対象外店）</option>
+            </select>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 p-3 space-y-2">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div>クーポン割引：<strong id="sim-coupon-val" class="text-emerald-700">-1,200円</strong></div>
+            <div>買いまわり付与目安：<strong id="sim-points-val" class="text-amber-700">+1,415 pt</strong></div>
+          </div>
+          <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <span class="text-xs text-slate-600">実質負担額目安（クーポン＋買いまわり分差引）</span>
+            <span class="text-base font-black text-amber-700">約 <span id="sim-net-cost">37,509</span>円</span>
+          </div>
+        </div>
+        <p class="text-[11px] text-slate-500 mt-2">※買いまわり特典（上限7,000pt、税抜価格基準の概算）と家電まつりクーポン（1.5万円〜500円/3.5万円〜1,200円/8万円〜5,000円OFF）の目安試算です。5と0のつく日（12/5・12/10）やSPU分はさらに加算されます。対象ショップは要確認。</p>
+      </div>
+
+      <!-- 冬トレンド品（毛布・こたつ・パネル）価格＆節電チェック -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2">🔥 暖冬シフト消費：ピンポイント暖房の価格帯＆電気代目安</div>
+        <div class="space-y-1.5 text-xs">
+          <div class="flex items-center justify-between gap-2 bg-white rounded-lg px-3 py-2 border border-slate-200">
+            <span class="font-bold text-slate-800">人感センサーパネルヒーター（楽天前年比約5倍）</span>
+            <span class="shrink-0 font-black text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">約5,480円〜 / 1h約3.8円(124W)</span>
+          </div>
+          <div class="flex items-center justify-between gap-2 bg-white rounded-lg px-3 py-2 border border-slate-200">
+            <span class="font-bold text-slate-800">電気毛布・敷きパッド（AI毛布前年比約1.5倍）</span>
+            <span class="shrink-0 font-black text-amber-800 bg-amber-50 px-2 py-0.5 rounded">2,550円〜18,900円（価格.com）</span>
+          </div>
+          <div class="flex items-center justify-between gap-2 bg-white rounded-lg px-3 py-2 border border-slate-200">
+            <span class="font-bold text-slate-800">小型こたつ（テクノス EKA-680AW / 山善等）</span>
+            <span class="shrink-0 font-black text-slate-800 bg-slate-100 px-2 py-0.5 rounded">6,847円〜17,800円 / 1h最大約2.9円</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション6：セールで損しない3原則・未確認事項・次期検証候補 -->
+    <section id="sec-safety" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm scroll-mt-20 space-y-4">
+      <div>
+        <span class="text-[10px] font-black tracking-wider text-amber-700 uppercase">STEP 6 / RULES & UNVERIFIED</span>
+        <h2 class="text-base sm:text-lg font-black text-slate-900">6. 見かけの値引きに騙されない3原則＆未確認事項</h2>
+      </div>
+
+      <!-- 安全な買い方3原則＆必須アイテム -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2">🛡️ 楽天スーパーSALEで後悔しない3原則</div>
+        <ul class="space-y-1.5 text-xs text-slate-700 leading-relaxed">
+          <li><strong class="text-slate-900">1. 「半額」の元値ではなく価格.com実勢最安と比べる：</strong>9月回の追跡では実勢比18〜38%安が実態。今回のデロンギのように楽天側が約6,000円高いケースもあります。</li>
+          <li><strong class="text-slate-900">2. エントリーと5と0のつく日（12/5・12/10）を外さない：</strong>買いまわりエントリーは事前受付中。楽天モバイル利用者は12/3 20:00先行セール対象です。</li>
+          <li><strong class="text-slate-900">3. スーパーDEALとタイムセールを混同しない：</strong>スーパーDEALは表示価格が下がらずポイント還元（10〜50%）です。現金支出を抑えたい場合はタイムセールやクーポンを優先してください。</li>
+        </ul>
+        <div id="accessory-box" class="mt-3 pt-3 border-t border-slate-200"></div>
+      </div>
+
+      <!-- 未確認事項リスト -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2">⚠️ 未確認事項（12月4日20:00以降に要確認の項目）</div>
+        <ul class="space-y-1 text-[11px] text-slate-600 list-disc pl-4 leading-relaxed">
+          <li><strong>半額タイムセールの販売時刻：</strong>象印 EQ-HM30、エコバックス DEEBOT T50 OMNI / N20 PRO PLUSの開始時刻は12/4 20:00に公開予定。</li>
+          <li><strong>家電まつりクーポンの対象ショップ：</strong>Lifeopt_lab掲載商品の販売店舗がクーポン対象に含まれるかは未確認。</li>
+          <li><strong>セール期間中の追加値下げ：</strong>ダイニチ HD-LX1226（現在40,124円）やデロンギ MDHAA15WIFI-BK（現在63,700円）がセール開始後にさらに下がるかは要継続監視。</li>
+          <li><strong>電気毛布・こたつ・電熱ベストの値下げ幅：</strong>通常最安は確認済みだが、スーパーSALE固有の割引額は未確認。</li>
+        </ul>
+      </div>
+
+      <!-- 次期検証候補 -->
+      <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
+        <div class="text-sm font-black text-slate-900 mb-2">📌 Lifeopt_lab 次の特集・調査候補（5テーマ）</div>
+        <div class="space-y-1.5 text-xs text-slate-700">
+          <div class="bg-white rounded-lg p-2 border border-slate-200/80"><strong>1. 象印 EQ-HM30 速報：</strong>実勢比約40%安の本命。枠公開後の在庫次第で即特集。</div>
+          <div class="bg-white rounded-lg p-2 border border-slate-200/80"><strong>2. 加湿器 HD-LX1226 価格続報：</strong>44,170円→40,124円への下落を受け、最安圏（39,400円台）との差を追跡。</div>
+          <div class="bg-white rounded-lg p-2 border border-slate-200/80"><strong>3. 電気毛布 徹底比較：</strong>AI毛布1.5倍トレンドに乗る広電・パナソニック等の比較（寝室特集へ展開）。</div>
+          <div class="bg-white rounded-lg p-2 border border-slate-200/80"><strong>4. パネルヒーター深掘り：</strong>前年比約5倍の最大成長カテゴリ。NISSYO既存LPからの横展開。</div>
+          <div class="bg-white rounded-lg p-2 border border-slate-200/80"><strong>5. 節電こたつ比較：</strong>1時間約2.9円〜の電気代訴求で小型〜家具調を用途別に選定。</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="w-full max-w-3xl mx-auto px-3 sm:px-5 mt-8 pt-5 border-t border-slate-200 text-xs text-slate-500 space-y-1.5">
+    <p class="font-bold text-slate-700">【広告表記・免責事項】</p>
+    <p>本ページはプロモーション（アフィリエイト広告）を含みます。掲載している税込価格・ポイント還元・セール枠情報は2026年12月2日時点の調査に基づく目安であり、最新の価格・在庫・販売開始時刻・クーポン適用条件は各販売ページにて必ずご確認ください。</p>
+    <p class="pt-1 text-slate-400">© 2026 LIFEOPT LAB All Rights Reserved.</p>
+  </footer>
+
+  <!-- データ＆ロジック（一括管理エリア） -->
+  <script>
+    const PAGE_DATA = {
+      saleConfig: {
+        enabled: true,
+        endDate: "2026-12-11",
+        text: "楽天スーパーSALE（12/4 20:00〜12/11 1:59）買いまわり事前エントリー受付中！楽天モバイルは12/3 20:00先行",
+        periodLabel: "12/4 20:00開始"
+      },
+
+      summarySlideImageUrl: "",
+
+      // 厳選7商品（imageUrl / officialWidgetHtml / affiliateUrl を後から差し替え可能）
+      products: [
+        {
+          id: "eqhm30",
+          rankLabel: "01",
+          sceneBadge: "値引き本物度 No.1（実勢比約40%安）",
+          category: "kitchen",
+          name: "象印 オーブントースター こんがり倶楽部",
+          model: "EQ-HM30",
+          type: "調理家電（スーパーSALE半額枠）",
+          priceText: "6,990円（セール予定・税込）",
+          priceSource: "市場最安11,746円〜（価格.com 12/2） / 直販19,580円",
+          score: "4.9",
+          affiliateLabel: "楽天スーパーSALEで在庫・枠時刻を確認",
+          affiliateUrl: "#",
+          imageUrl: "",
+          officialWidgetHtml: "",
+          lifeBenefit: "食パン4枚・25cmピザも焼ける石窯仕立ての上位トースターが、市場最安値より約4,700円も安い6,990円で狙える今冬最大の目玉。",
+          selectionReason: "セール表示の元値13,980円（半額6,990円）だけでなく、現在の価格.com最安値11,746円と比べても約40%安い「本物の値下げ」。消費電力1300W・80〜250℃・8つの自動コース・はずせるとびら搭載。",
+          specs: {
+            discount: "市場最安比 約4,756円安（約40%OFF）",
+            saleWindow: "12/4 20:00に販売時刻公開（要確認）",
+            specSummary: "1300W / 4枚焼き / 80〜250℃ / 5.0kg",
+            size: "34.5×36.5×23cm（庫内27×30×8.5cm）"
+          },
+          ratings: [
+            { label: "実勢比のお得度", val: 5.0 },
+            { label: "機能・容量(4枚焼き)", val: 4.8 },
+            { label: "手頃さ(1万円以下)", val: 5.0 },
+            { label: "購入難易度(争奪戦)", val: 3.2 },
+            { label: "価格透明性", val: 4.9 }
+          ],
+          pros: [
+            "現在の価格.com最安（11,746円）や象印直販（19,580円）と比べても圧倒的に安い",
+            "石窯構造＆マイコン8自動コースでトーストから揚げ物温め直しまで対応",
+            "はずせるとびら＆30分ロングタイマーで日常の使いやすさ・掃除性も高い"
+          ],
+          cons: [
+            "半額タイムセール枠のため、開始時刻（12/4 20:00公開）の早押し競争になりやすい",
+            "売り切れ・枠終了時は通常価格に戻るため、事前のお気に入り登録が必須"
+          ],
+          verdictNote: "判定：今回調査したスーパーSALE目玉の中で「値引きの本物度」No.1。買えるなら即決水準。"
+        },
+        {
+          id: "hxtk12",
+          rankLabel: "02",
+          sceneBadge: "冬家電リアル値下げ No.1（約24%安）",
+          category: "winter",
+          name: "シャープ 加湿セラミックファンヒーター",
+          model: "HX-TK12-W",
+          type: "暖房＋加湿（プラズマクラスター）",
+          priceText: "18,980円（税込）",
+          priceSource: "調査時24,800円→18,980円（楽天キタムラ・価格.com最安と一致）",
+          score: "4.8",
+          affiliateLabel: "楽天・ECで最新価格と在庫を見る",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2e1cd9.905f9357.5a2e1cda.1d782f73/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Femedama%2F4550556142717%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/emedama/cabinet/2717/4550556142717_1.jpg",
+          officialWidgetHtml: "",
+          lifeBenefit: "二重安全転倒OFF＆加湿650mL/hの子ども・ペット向けNo.1機が、タイムセール待ちなしで今すぐ5,820円安の市場最安水準で買える。",
+          selectionReason: "調査開始時点の24,800円から18,980円（-5,820円・約24%ダウン）へ実勢ベースで値下がり。価格.com最安（14店舗）とも一致しており、見かけの割引ではない。",
+          specs: {
+            discount: "調査時比 5,820円安（約24%OFF）",
+            saleWindow: "通常在庫で購入可（早押し不要）",
+            specSummary: "強1200W / 加湿650mL/h / 5.5kg",
+            size: "420×175×420mm（木造6畳/鉄筋8畳）"
+          },
+          ratings: [
+            { label: "実勢比のお得度", val: 4.8 },
+            { label: "安全性(二重転倒OFF)", val: 5.0 },
+            { label: "買いやすさ(通常在庫)", val: 5.0 },
+            { label: "加湿・乾燥対策", val: 4.9 },
+            { label: "省エネ(電気代)", val: 3.6 }
+          ],
+          pros: [
+            "時間限定の争奪戦に参加せず、確実に18,980円（市場最安一致）で購入可能",
+            "マイベスト検証で安全性5.00・総合1位を獲得した安心モデル",
+            "5と0のつく日（12/5・12/10）や買いまわりでさらにポイント上乗せが可能"
+          ],
+          cons: [
+            "強運転1200Wは電気代が高め（1h約37円）なため、Wセンサー自動運転活用が前提",
+            "人感センサーは非搭載、タンク3.1Lは強加湿時約4.8〜4.9時間で給水が必要"
+          ],
+          verdictNote: "判定：タイムセールに頼らず「実勢ベースで確実に安く買える」冬家電の筆頭。"
+        },
+        {
+          id: "hdlx1226",
+          rankLabel: "03",
+          sceneBadge: "加湿器下落ウォッチ（4,046円安）",
+          category: "winter",
+          name: "ダイニチ ハイブリッド式加湿器",
+          model: "HD-LX1226",
+          type: "リビング大容量加湿器（2026年モデル）",
+          priceText: "40,124円（税込）",
+          priceSource: "楽天ビック 12/1:44,170円→12/2:40,124円（価格.com最安39,408円〜）",
+          score: "4.7",
+          affiliateLabel: "楽天ビック・ECで最新価格を見る",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2bdf8c.15fb74cb.5a2bdf8d.fd434904/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbiccamera%2F4951272037286%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/biccamera/cabinet/product/18547/00000015399405_a01.jpg",
+          officialWidgetHtml: "",
+          lifeBenefit: "33畳対応・1,200mL/h＆掃除が劇的にラクな2026年フラッグシップ加湿器が、市場最安圏（39,400円台）に肉薄する水準へ下落。",
+          selectionReason: "楽天ビックで12/1の44,170円から12/2に40,124円（-4,046円）へ下落。価格.com最安（39,408円〜）に近く、ポイント還元や家電まつりクーポン（35,000円〜1,200円OFF対象なら）で実質最安超えも狙える。",
+          specs: {
+            discount: "前日比 4,046円安（最安圏と差約700円）",
+            saleWindow: "通常在庫あり（セール中の追加変動注目）",
+            specSummary: "1,200mL/h / 7.0L / 最小13dB / 6.3kg",
+            size: "390×289×405mm（木造20畳/洋室33畳）"
+          },
+          ratings: [
+            { label: "市場最安との近さ", val: 4.7 },
+            { label: "加湿能力・掃除の楽さ", val: 5.0 },
+            { label: "ポイント還元期待", val: 4.8 },
+            { label: "静音性(13dB〜)", val: 4.5 },
+            { label: "初期コスト", val: 3.5 }
+          ],
+          pros: [
+            "発売時初値（45,805円）から緩やかに下落し、楽天でも4万円台前半へ到達",
+            "使い捨てトレイカバー＋かんたんフィルタークリーナーで掃除負担が最小",
+            "家電まつり1,200円OFFクーポンや買いまわりが適用できれば実質3万円台後半"
+          ],
+          cons: [
+            "価格.com最安（39,408円）よりは現金ベースで約716円高い（ポイントで相殺可）",
+            "7.0Lタンクは満水時重く、上から給水には非対応"
+          ],
+          verdictNote: "判定：すでにLifeopt_lab掲載中のリビングNo.1。スーパーSALE期間中の価格続報にも注目。"
+        },
+        {
+          id: "t50omni",
+          rankLabel: "04",
+          sceneBadge: "ロボット掃除機 超目玉（実勢9.9万→3.98万）",
+          category: "clean",
+          name: "エコバックス DEEBOT T50 OMNI",
+          model: "薄型全自動ロボット掃除機",
+          type: "掃除機（スーパーSALE半額枠）",
+          priceText: "39,800円（セール予定・税込）",
+          priceSource: "価格.com最安 99,800円〜（12/2確認） / 元表示129,800円",
+          score: "4.6",
+          affiliateLabel: "楽天スーパーSALEで枠時刻・詳細を見る",
+          affiliateUrl: "#",
+          imageUrl: "",
+          officialWidgetHtml: "",
+          lifeBenefit: "10万円クラスの全自動ステーション付き薄型ロボット掃除機が、大掃除シーズンに3万円台で手に入る破格の目玉枠。",
+          selectionReason: "セール表示の元値129,800円に対し、価格.comの実勢最安値でも99,800円〜（レビュー4.07/25件）。そこから39,800円は約60%安水準の超目玉だが、販売時刻・台数が未確認。",
+          specs: {
+            discount: "価格.com実勢比 約60,000円安水準",
+            saleWindow: "12/4 20:00に販売枠時刻公開（未確認）",
+            specSummary: "OMNI全自動ステーション付き薄型モデル",
+            size: "詳細寸法は販売ページにて要確認"
+          },
+          ratings: [
+            { label: "実勢比の値引き幅", val: 5.0 },
+            { label: "大掃除・時短効果", val: 4.9 },
+            { label: "手頃さ", val: 4.2 },
+            { label: "購入難易度(争奪戦)", val: 2.5 },
+            { label: "情報確定度(時刻未定)", val: 3.5 }
+          ],
+          pros: [
+            "価格.com最安（99,800円〜）と比較しても圧倒的な値引き幅",
+            "年末の大掃除タイミングに床掃除・モップ掛けを自動化できる"
+          ],
+          cons: [
+            "タイムセール枠の時刻・数量が12/4 20:00まで非公開で争奪戦が極めて激しい予想",
+            "同シリーズのDEEBOT N20 PRO PLUS（26,800円枠）は実勢約29,800円前後のため値引き幅は小さめ"
+          ],
+          verdictNote: "判定：価格差は絶大だが狭き門。買えなかった場合の代替検討（N20 PRO PLUS等）は通常価格との差を冷静に見ること。"
+        },
+        {
+          id: "dysonv12",
+          rankLabel: "05",
+          sceneBadge: "掃除機 30分限定半額枠",
+          category: "clean",
+          name: "Dyson V12 Origin",
+          model: "SV49OR",
+          type: "コードレス掃除機（公式半額枠）",
+          priceText: "34,925円（セール予定・税込）",
+          priceSource: "Dyson公式元値69,850円（過去Amazon記録42,000〜49,800円 / 現行42,999円〜系）",
+          score: "4.4",
+          affiliateLabel: "Dyson公式楽天店で30分枠を確認",
+          affiliateUrl: "#",
+          imageUrl: "",
+          officialWidgetHtml: "",
+          lifeBenefit: "軽量で扱いやすいダイソンV12シリーズが、公式ショップの2年保証付きで3万円台半ばに。12/4夜22:30からの30分一本勝負。",
+          selectionReason: "12月4日22:30〜22:59の30分限定枠（Dyson公式店）。元値69,850円は実勢ではないものの、過去のAmazon販売記録（42,000〜49,800円）や価格.comのV12s系（42,999円〜）と比べても安い水準。",
+          specs: {
+            discount: "過去実売比 約7,000〜15,000円安水準",
+            saleWindow: "12/4（金）22:30〜22:59（30分限定）",
+            specSummary: "コードレスサイクロン / メーカー2年保証",
+            size: "軽量シンプルモデル（SV49OR）"
+          },
+          ratings: [
+            { label: "実勢比のお得度", val: 4.5 },
+            { label: "公式ショップ安心感", val: 4.9 },
+            { label: "時刻の明確さ", val: 5.0 },
+            { label: "購入難易度(30分枠)", val: 3.3 },
+            { label: "元値とのギャップ", val: 3.5 }
+          ],
+          pros: [
+            "販売枠の時刻（12/4 22:30〜22:59）が商品ページで事前確定しており狙いやすい",
+            "Dyson公式ストアの新品・国内正規品（メーカー2年保証）で安心"
+          ],
+          cons: [
+            "「半額」の元値69,850円は実勢価格ではなく、実際の割引幅は1.5〜3割程度",
+            "22:30開始の30分限定のためアラーム設定と事前待機が必要"
+          ],
+          verdictNote: "判定：時刻が確定しているため狙いやすい。30分限定なので事前の買い物かご・ログイン準備を推奨。"
+        },
+        {
+          id: "jpia100",
+          rankLabel: "06",
+          sceneBadge: "定番圧力IH炊飯器（実勢比約18%安）",
+          category: "kitchen",
+          name: "タイガー 圧力IH炊飯器 ご泡火炊き",
+          model: "JPI-A100",
+          type: "調理家電（スーパーSALE初日30分枠）",
+          priceText: "34,800円（セール予定・税込）",
+          priceSource: "元表示76,780円 / 9月回同枠時・他店実売42,261円〜（現在Amazon60,556円）",
+          score: "4.2",
+          affiliateLabel: "楽天スーパーSALEで20:00枠を確認",
+          affiliateUrl: "#",
+          imageUrl: "",
+          officialWidgetHtml: "",
+          lifeBenefit: "遠赤9層土鍋かまどコート釜の圧力IH炊飯器が34,800円。9月回でも実績のある定番タイムセール枠。",
+          selectionReason: "12月4日20:00〜20:29の30分限定枠。9月回でも同額で登場し、他店実売（42,261円〜）比で約18%安かったが、同店は枠終了後に37,800円へ戻した実績がある（実質3,000円差の局面も）。",
+          specs: {
+            discount: "9月回他店実売比 約18%安（同店通常比3,000円差の例）",
+            saleWindow: "12/4（金）20:00〜20:29（30分限定）",
+            specSummary: "5.5合炊き / 圧力IH / 2020年発売型",
+            size: "ご泡火炊き JPI-A100"
+          },
+          ratings: [
+            { label: "実勢比のお得度", val: 3.9 },
+            { label: "炊飯性能・人気", val: 4.6 },
+            { label: "時刻の明確さ", val: 5.0 },
+            { label: "型式の鮮度(2020年型)", val: 3.4 },
+            { label: "実質差額の納得感", val: 3.8 }
+          ],
+          pros: [
+            "12/4 20:00〜20:29と開始時刻が確定しており、セール開始直後に狙える",
+            "9月回の追跡データがあり、価格推移が読める安心感"
+          ],
+          cons: [
+            "「半額（76,780円→34,800円）」に見えるが実勢比では約18%安（枠後37,800円の前例あり）",
+            "2020年発売モデルのため、最新世代（JRI系等）の相場3万円台前半とも比較したい"
+          ],
+          verdictNote: "判定：実勢より安いのは事実だが「半額」という言葉を鵜呑みにせず、最新型番の価格とも比較するのが賢明。"
+        },
+        {
+          id: "mdhaa15",
+          rankLabel: "07",
+          sceneBadge: "⚠️ 割高注意（楽天と最安に約6,000円差）",
+          category: "winter",
+          name: "デロンギ マルチダイナミックヒーター",
+          model: "MDHAA15WIFI-BK",
+          type: "リビング補助（既存掲載ウォッチ）",
+          priceText: "63,700円（楽天リンク先・税込）",
+          priceSource: "価格.com最安 57,365〜57,742円（12/2調査）",
+          score: "3.9",
+          affiliateLabel: "楽天（63,700円）と他店価格を比較確認",
+          affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a2e1613.8f9d12c4.5a2e1614.480ad90d/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgreenflora%2F2177-003380%2F&link_type=hybrid_url&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJoeWJyaWRfdXJsIiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9",
+          imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/greenflora/cabinet/amayahoo/07025372/2177-003380.jpg",
+          officialWidgetHtml: "",
+          lifeBenefit: "性能はリビング補助No.1だが、楽天63,700円は最安57,365円〜より6,335円高い。クーポン1,200円OFF＋買いまわり10店舗(+9倍)でようやく並ぶ分岐点。",
+          selectionReason: "製品自体は10〜13畳対応・Wi-Fiアプリ制御で非常に優秀。ただしアフィリエイトリンク先の楽天価格（63,700円）が価格.com最安（57,365円〜）より約6,000円高いため、現時点では割高注意枠として明記。",
+          specs: {
+            discount: "⚠️ 市場最安圏より約6,000円割高（12/2時点）",
+            saleWindow: "12/4以降の楽天側値下げ・ポイント倍率次第",
+            specSummary: "1500W(5段階) / 10〜13畳 / 12.5kg",
+            size: "275×495×665mm（表面平均約60℃）"
+          },
+          ratings: [
+            { label: "製品性能(リビング補助)", val: 4.9 },
+            { label: "現在のお得度(楽天)", val: 2.5 },
+            { label: "静音・乾燥対策", val: 4.8 },
+            { label: "価格透明性(要注意)", val: 5.0 },
+            { label: "買いまわり逆転余地", val: 3.5 }
+          ],
+          pros: [
+            "無風・静音で乾燥しにくく、アプリ遠隔操作ができるリビング補助No.1機",
+            "買いまわり10倍＋家電まつり1,200円OFF等が重なれば実質価格差は縮まる"
+          ],
+          cons: [
+            "12/2時点の楽天価格63,700円は、価格.com最安57,365円〜より約6,000円高い",
+            "スーパーSALE期間中に楽天側が値下げするかは未確認のため、事前チェック必須"
+          ],
+          verdictNote: "損益分岐点：最安57,365円との差は6,335円。家電まつり1,200円OFF＋買いまわり10店舗(+9倍=約5,113pt)で実質約57,387円とようやく最安に並ぶ水準のため、5と0の日やSPU上乗せ・セール値下げがなければ他店が有利。"
+        }
+      ],
+
+      // セクション4：攻略・冬トレンドタブ
+      guides: [
+        {
+          id: "half_types",
+          label: "「半額」3種類の見分け方",
+          tip: "【最重要】楽天スーパーSALEの「半額」は仕組みが3つに分かれます。9月回の追跡では、目玉家電の実質値引きは表示の半分ではなく「実勢比 約18〜38%安」でした。",
+          items: [
+            { title: "1. 半額タイムセール", badge: "現金値下がり・枠30分〜1h", desc: "日替わり・時間限定で価格そのものが下がる数量限定枠。家電は30分〜1時間が多く、多くは12/4 20:00に時刻公開（Dyson・タイガーは事前公開済み）。" },
+            { title: "2. 最大50%OFFクーポン", badge: "開始2時間限定など", desc: "対象ショップの店内全品に使えるクーポン。開始2時間限定クーポンは12/4 21:59まで獲得でき、12/4 20:00〜21:59の2時間だけ利用可能。" },
+            { title: "3. 楽天スーパーDEAL", badge: "表示価格は下がらない", desc: "購入金額の10〜50%がポイント還元される仕組み。日用品まとめ買いでは最大50%還元があるが、支払い額そのものは下がらない点に注意。" }
+          ]
+        },
+        {
+          id: "coupons",
+          label: "開催スケジュール＆家電クーポン",
+          tip: "買いまわりエントリーは11/28から受付中（最大10倍・上限7,000pt、付与2027/1/15頃・期限2027/2/28）。会期中の「5と0のつく日」は12/5（土）と12/10（木）です。",
+          items: [
+            { title: "開催期間と先行セール", badge: "12/4 20:00〜12/11 1:59", desc: "楽天モバイル対象プラン利用者は12月3日（木）20:00から先行セールに参加可能。" },
+            { title: "家電まつり 5,000円OFFクーポン", badge: "80,000円以上・先着400回", desc: "対象ショップ限定・1人1回まで（対象ショップ一覧は事前に要確認）。" },
+            { title: "家電まつり 1,200円 / 500円OFF", badge: "3.5万〜1,200円 / 1.5万〜500円", desc: "35,000円以上で1,200円OFF（先着4,100回）、15,000円以上で500円OFF（先着4,000回）。" }
+          ]
+        },
+        {
+          id: "winter_trend",
+          label: "暖冬シフト消費・冬トレンド",
+          tip: "楽天市場の2026年冬トレンド予測（10/28発表）は「暖冬シフト消費」。電気代高騰を背景に、部屋全体ではなく必要な場所だけ温める商品が急伸しています。",
+          items: [
+            { title: "人感センサー搭載パネルヒーター（前年比 約5倍）", badge: "今冬最大の伸び", desc: "約124W・1時間約3.8円の省エネと「離席で自動OFF」が支持され急成長（例：NISSYO 5,480円）。" },
+            { title: "AI電気毛布・タイマー付き毛布（前年比 約1.5倍）", badge: "5,000〜19,000円帯", desc: "広電 CWK551BG（7,486円〜）、パナソニック DB-U13T（5,445円〜）など単価が手頃で寝室節電に最適。" },
+            { title: "小型こたつ・電熱ベスト", badge: "スポット節電の定番", desc: "こたつは最大でも1h約2.9円目安（EKA-680AW等）。電熱ベストは2,980〜8,960円帯だが通常からの値下げ幅訴求には不向き。" }
+          ]
+        }
+      ],
+
+      accessories: [
+        {
+          name: "デジタル温湿度計（乾燥・過加湿チェック）",
+          note: "買いまわりの「あと1店舗（1,000円以上）」達成にも実用的な冬支度アイテム。",
+          url: "#"
+        },
+        {
+          name: "クエン酸クリーナー（加湿器・ケトル洗浄用）",
+          note: "加湿器や電気ケトルのまとめ買い・1,000円ポッキリ買いまわり調整に最適。",
+          url: "#"
+        }
+      ]
+    };
+
+    // 1. セールバナー
+    function initSaleBanner() {
+      const cfg = PAGE_DATA.saleConfig;
+      if (!cfg || !cfg.enabled) return;
+      const now = new Date();
+      const end = new Date(cfg.endDate + "T23:59:59+09:00");
+      if (now <= end) {
+        const banner = document.getElementById("sale-banner");
+        document.getElementById("sale-banner-text").textContent = cfg.text;
+        document.getElementById("sale-banner-period").textContent = cfg.periodLabel;
+        banner.classList.remove("hidden");
+      }
+    }
+
+    function initHeroSlide() {
+      if (PAGE_DATA.summarySlideImageUrl) {
+        document.getElementById("hero-slide-img").src = PAGE_DATA.summarySlideImageUrl;
+        document.getElementById("hero-slide-wrapper").classList.remove("hidden");
+      }
+    }
+
+    // 2. 3問パーソナル診断
+    const diagState = { q1: "kitchen", q2: "real_discount", q3: "time_sale" };
+
+    function evaluateDiagnosis() {
+      const scores = PAGE_DATA.products.map(p => {
+        let pts = parseFloat(p.score) * 10;
+
+        if (diagState.q1 === "kitchen") {
+          if (p.category === "kitchen") pts += 24;
+          else pts -= 10;
+        } else if (diagState.q1 === "winter") {
+          if (p.category === "winter") pts += 26;
+          else pts -= 12;
+        } else if (diagState.q1 === "clean") {
+          if (p.category === "clean") pts += 28;
+          else pts -= 14;
+        }
+
+        if (diagState.q2 === "real_discount") {
+          if (p.id === "eqhm30" || p.id === "t50omni" || p.id === "hxtk12") pts += 26;
+          if (p.id === "mdhaa15") pts -= 25;
+        } else if (diagState.q2 === "steady_drop") {
+          if (p.id === "hxtk12" || p.id === "hdlx1226") pts += 30;
+          if (p.id === "mdhaa15") pts -= 20;
+        } else if (diagState.q2 === "under10k") {
+          if (p.id === "eqhm30") pts += 34;
+          if (p.id === "mdhaa15" || p.id === "hdlx1226") pts -= 15;
+        } else if (diagState.q2 === "highend") {
+          if (p.id === "t50omni" || p.id === "dysonv12" || p.id === "hdlx1226") pts += 24;
+        } else if (diagState.q2 === "safety") {
+          if (p.id === "hxtk12" || p.id === "hdlx1226") pts += 28;
+        } else if (diagState.q2 === "point") {
+          if (p.id === "hdlx1226" || p.id === "hxtk12") pts += 26;
+        }
+
+        if (diagState.q3 === "no_rush") {
+          if (p.id === "hxtk12" || p.id === "hdlx1226") pts += 22;
+          if (p.id === "eqhm30" || p.id === "t50omni" || p.id === "dysonv12") pts -= 16;
+        } else if (diagState.q3 === "price_watch") {
+          if (p.id === "hdlx1226" || p.id === "hxtk12" || p.id === "mdhaa15") pts += 14;
+        }
+
+        return { product: p, pts };
+      });
+
+      scores.sort((a, b) => b.pts - a.pts);
+      const top1 = scores[0].product;
+      const top2 = scores[1].product;
+
+      document.getElementById("diag-result").innerHTML = [
+        { label: "ベスト推奨 1位", item: top1, primary: true },
+        { label: "次点候補 2位", item: top2, primary: false }
+      ].map(({ label, item, primary }) => `
+        <div class="rounded-xl p-3.5 border ${primary ? "bg-amber-50/90 border-amber-300" : "bg-slate-50 border-slate-200"} flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="text-[10px] font-black px-2 py-0.5 rounded ${primary ? "bg-amber-600 text-white" : "bg-slate-700 text-white"}">${label}</span>
+              <span class="text-xs font-black text-slate-900">お得度 ★${item.score}</span>
+              <span class="text-[10px] font-bold text-slate-600 bg-white border border-slate-200 px-1.5 py-0.5 rounded">${item.type}</span>
+            </div>
+            <div class="text-sm font-black text-slate-900">${item.name} (${item.model}) <span class="text-xs font-bold text-amber-800 ml-1">${item.priceText}</span></div>
+            <p class="text-xs text-slate-600 mt-1 leading-snug">${item.lifeBenefit}</p>
+          </div>
+          <a href="#card-${item.id}" onclick="highlightCard('${item.id}')" class="shrink-0 text-center py-2 px-3.5 rounded-lg text-xs font-bold ${primary ? "bg-slate-900 text-white" : "bg-white text-slate-800 border border-slate-300"}">
+            詳細カルテを見る ↓
+          </a>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".diag-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const q = btn.dataset.q;
+        diagState[q] = btn.dataset.val;
+        document.querySelectorAll(`.diag-btn[data-q="${q}"]`).forEach(b => {
+          b.classList.remove("bg-slate-900", "border-slate-900", "text-white");
+          b.classList.add("bg-white", "border-slate-300", "text-slate-700");
+        });
+        btn.classList.remove("bg-white", "border-slate-300", "text-slate-700");
+        btn.classList.add("bg-slate-900", "border-slate-900", "text-white");
+        evaluateDiagnosis();
+      });
+    });
+
+    // 3. 実勢比較表レンダリング
+    function renderCompareTable() {
+      const tbody = document.getElementById("compare-tbody");
+      tbody.innerHTML = PAGE_DATA.products.map(p => `
+        <tr class="hover:bg-slate-50">
+          <td class="p-2.5">
+            <span class="inline-block text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 mb-0.5">${p.sceneBadge}</span>
+            <div>
+              <a href="#card-${p.id}" onclick="highlightCard('${p.id}')" class="font-black text-slate-900 underline decoration-slate-300 hover:decoration-amber-600">${p.name} (${p.model})</a>
+            </div>
+          </td>
+          <td class="p-2.5 font-black text-amber-800 whitespace-nowrap">${p.priceText}</td>
+          <td class="p-2.5 text-[11px] text-slate-700">${p.priceSource}</td>
+          <td class="p-2.5 font-bold text-slate-900">${p.specs.discount}</td>
+          <td class="p-2.5 text-[11px] text-slate-600">${p.specs.saleWindow}</td>
+        </tr>
+      `).join("");
+    }
+
+    // 4. 詳細カルテレンダリング
+    function renderCards() {
+      document.getElementById("cards-container").innerHTML = PAGE_DATA.products.map(p => `
+        <article id="card-${p.id}" class="bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 shadow-sm transition-all scroll-mt-24">
+          <div class="flex items-start justify-between gap-2 mb-2">
+            <span class="inline-block bg-amber-600 text-white text-[11px] font-black px-2.5 py-0.5 rounded">
+              ${p.rankLabel}｜${p.sceneBadge}
+            </span>
+            <div class="bg-slate-900 text-white px-2.5 py-1 rounded-lg text-right shrink-0">
+              <span class="text-[9px] block leading-none text-slate-300">お得度</span>
+              <span class="text-sm font-black text-amber-400 leading-tight">${p.score}<span class="text-[10px] text-white font-normal">/5</span></span>
+            </div>
+          </div>
+
+          <h3 class="text-base sm:text-lg font-black text-slate-900 leading-snug">
+            ${p.name} <span class="text-xs font-normal text-slate-500">(${p.model})</span>
+          </h3>
+          <div class="mt-1 flex flex-wrap items-baseline gap-2">
+            <span class="text-lg font-black text-amber-800">${p.priceText}</span>
+            <span class="text-[11px] text-slate-500">${p.priceSource}</span>
+          </div>
+
+          <!-- 商品画像スロット -->
+          ${p.imageUrl ? `
+            <div class="my-3 bg-white border border-slate-200 rounded-xl p-3 text-center">
+              <img src="${p.imageUrl}" alt="${p.name}" class="max-h-48 w-auto max-w-full mx-auto object-contain rounded-lg" />
+            </div>
+          ` : ""}
+          ${p.officialWidgetHtml ? `
+            <div class="official-widget-box my-3 bg-white border border-slate-200 rounded-xl p-2.5 text-center">
+              ${p.officialWidgetHtml}
+            </div>
+          ` : ""}
+
+          <div class="mt-2.5 bg-amber-50 border border-amber-200 rounded-xl p-2.5 text-xs text-amber-950 font-bold leading-snug">
+            ✨ この商品で変わる暮らし：${p.lifeBenefit}
+          </div>
+
+          <p class="mt-2 bg-slate-50 border border-slate-200/80 rounded-xl p-3 text-xs text-slate-700 leading-relaxed">
+            <strong class="text-slate-900">実勢比較の検証結果：</strong>${p.selectionReason}
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-3 text-xs">
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">実質値引き</span>
+              <strong class="text-slate-800">${p.specs.discount}</strong>
+            </div>
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">販売枠・条件</span>
+              <strong class="text-slate-800">${p.specs.saleWindow}</strong>
+            </div>
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">主要スペック</span>
+              <strong class="text-slate-800">${p.specs.specSummary}</strong>
+            </div>
+            <div class="bg-slate-50 rounded-lg p-2 border border-slate-100">
+              <span class="text-slate-400 block text-[10px]">寸法・目安</span>
+              <strong class="text-slate-800">${p.specs.size}</strong>
+            </div>
+          </div>
+
+          <div class="mt-3.5 pt-3 border-t border-slate-100 space-y-2">
+            ${p.affiliateUrl !== "#" ? `
+            <a href="${p.affiliateUrl}" class="block w-full text-center py-2.5 px-4 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-black text-xs sm:text-sm shadow-sm transition">
+              ${p.affiliateLabel} ↗
+            </a>` : `
+            <p class="text-center text-[11px] text-slate-400 font-bold py-1">※ この商品の購入リンクは準備中です（12/4のセール開始時に公開予定）</p>`}
+
+            <details class="group">
+              <summary class="cursor-pointer select-none flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700">
+                <span>5軸評価・おすすめ理由・注意すべき点を見る</span>
+                <svg class="chevron-icon w-3.5 h-3.5 text-slate-500 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </summary>
+
+              <div class="mt-2.5 pt-2.5 border-t border-slate-100 space-y-3 text-xs leading-relaxed">
+                <div class="space-y-1.5 bg-slate-50 p-3 rounded-xl border border-slate-200/70">
+                  ${p.ratings.map(r => `
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="text-slate-700 font-medium">${r.label}</span>
+                      <div class="flex items-center gap-2 flex-1 max-w-[160px]">
+                        <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
+                          <div class="bg-amber-500 h-full rounded-full" style="width: ${(r.val / 5) * 100}%"></div>
+                        </div>
+                        <span class="font-bold text-slate-900 w-6 text-right">${r.val.toFixed(1)}</span>
+                      </div>
+                    </div>
+                  `).join("")}
+                </div>
+
+                <div>
+                  <div class="font-bold text-emerald-800 mb-1">◎ 今回のセール・価格面での強み</div>
+                  <ul class="list-disc pl-4 space-y-1 text-slate-700">
+                    ${p.pros.map(item => `<li>${item}</li>`).join("")}
+                  </ul>
+                </div>
+
+                <div>
+                  <div class="font-bold text-rose-800 mb-1">▲ 購入前の注意点・リスク</div>
+                  <ul class="list-disc pl-4 space-y-1 text-slate-700">
+                    ${p.cons.map(item => `<li>${item}</li>`).join("")}
+                  </ul>
+                </div>
+
+                <div class="bg-amber-50/80 border border-amber-200 rounded-lg p-2.5 text-[11px] text-slate-700">
+                  ${p.verdictNote}
+                </div>
+              </div>
+            </details>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    // 5. セール攻略・冬トレンド早見表
+    let activeGuideId = "half_types";
+    function renderGuides() {
+      document.getElementById("guide-tabs").innerHTML = PAGE_DATA.guides.map(g => `
+        <button type="button" onclick="selectGuide('${g.id}')" class="px-3 py-1.5 rounded-lg text-xs font-bold transition ${g.id === activeGuideId ? "bg-slate-900 text-white" : "bg-slate-100 text-slate-700 hover:bg-slate-200"}">
+          ${g.label}
+        </button>
+      `).join("");
+
+      const g = PAGE_DATA.guides.find(x => x.id === activeGuideId);
+      document.getElementById("guide-tip").textContent = g.tip;
+      document.getElementById("guide-list").innerHTML = g.items.map(item => `
+        <div class="bg-slate-50 rounded-xl border border-slate-200 p-3 text-xs">
+          <div class="flex items-center justify-between gap-2 mb-1">
+            <div class="font-black text-slate-900">${item.title}</div>
+            <span class="text-[10px] font-bold text-amber-900 bg-amber-100 px-2 py-0.5 rounded shrink-0">${item.badge}</span>
+          </div>
+          <p class="text-slate-700 leading-relaxed">${item.desc}</p>
+        </div>
+      `).join("");
+    }
+
+    window.selectGuide = function(id) {
+      activeGuideId = id;
+      renderGuides();
+    };
+
+    // 6. 買いまわり＆クーポン実質価格シミュレーター
+    function updateSimulator() {
+      const price = Math.max(0, parseFloat(document.getElementById("sim-price").value) || 0);
+      const shops = parseInt(document.getElementById("sim-shops").value, 10) || 1;
+      const couponMode = document.getElementById("sim-coupon").value;
+
+      let couponDiscount = 0;
+      if (couponMode === "auto") {
+        if (price >= 80000) couponDiscount = 5000;
+        else if (price >= 35000) couponDiscount = 1200;
+        else if (price >= 15000) couponDiscount = 500;
+      }
+
+      const afterCoupon = Math.max(0, price - couponDiscount);
+      const taxExcluded = Math.floor(afterCoupon / 1.1);
+      const bonusRate = Math.max(0, shops - 1) * 0.01;
+      const rawPoints = Math.floor(taxExcluded * bonusRate);
+      const points = Math.min(7000, rawPoints);
+      const netCost = Math.max(0, afterCoupon - points);
+
+      document.getElementById("sim-coupon-val").textContent = couponDiscount > 0 ? `-${couponDiscount.toLocaleString()}円` : "0円（条件外）";
+      document.getElementById("sim-points-val").textContent = `+${points.toLocaleString()} pt` + (rawPoints > 7000 ? "（上限到達）" : "");
+      document.getElementById("sim-net-cost").textContent = netCost.toLocaleString();
+    }
+
+    document.getElementById("sim-price").addEventListener("input", updateSimulator);
+    document.getElementById("sim-shops").addEventListener("change", updateSimulator);
+    document.getElementById("sim-coupon").addEventListener("change", updateSimulator);
+
+    // 7. 必須アクセサリ
+    function renderAccessories() {
+      if (!PAGE_DATA.accessories.some(acc => acc.url !== "#")) {
+        document.getElementById("accessory-box").style.display = "none";
+        return;
+      }
+      document.getElementById("accessory-box").innerHTML = `
+        <div class="text-xs font-black text-slate-800 mb-1.5">買いまわり調整にも使える冬支度アイテム（PR）</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          ${PAGE_DATA.accessories.filter(acc => acc.url !== "#").map(acc => `
+            <a href="${acc.url}" class="block bg-white hover:bg-amber-50 border border-slate-200 rounded-lg p-2.5 transition">
+              <div class="text-xs font-bold text-amber-800">${acc.name} ↗</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">${acc.note}</div>
+            </a>
+          `).join("")}
+        </div>
+      `;
+    }
+
+    // 8. ハッシュ強調
+    window.highlightCard = function(id) {
+      const el = document.getElementById("card-" + id);
+      if (!el) return;
+      el.classList.remove("highlight-pulse");
+      void el.offsetWidth;
+      el.classList.add("highlight-pulse");
+    };
+
+    function handleInitialHash() {
+      const hash = window.location.hash.replace("#", "").replace("card-", "");
+      if (!hash) return;
+      const target = document.getElementById("card-" + hash);
+      if (target) {
+        setTimeout(() => {
+          target.scrollIntoView({ behavior: "smooth", block: "center" });
+          highlightCard(hash);
+        }, 250);
+      }
+    }
+
+    initSaleBanner();
+    initHeroSlide();
+    evaluateDiagnosis();
+    renderCompareTable();
+    renderCards();
+    renderGuides();
+    updateSimulator();
+    renderAccessories();
+    handleInitialHash();
+    window.addEventListener("hashchange", handleInitialHash);
+  </script>
+</body>
+</html>
