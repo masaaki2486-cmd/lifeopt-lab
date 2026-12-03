@@ -394,6 +394,7 @@
       products: [
         {
           id: "eqhm30",
+          lpUrl: "eq-hm30/",
           rankLabel: "01",
           sceneBadge: "値引き本物度 No.1（実勢比約40%安）",
           category: "kitchen",
@@ -517,6 +518,7 @@
         },
         {
           id: "t50omni",
+          lpUrl: "t50-omni/",
           rankLabel: "04",
           sceneBadge: "ロボット掃除機 超目玉（実勢9.9万→3.98万）",
           category: "clean",
@@ -557,6 +559,7 @@
         },
         {
           id: "dysonv12",
+          lpUrl: "dyson-v12/",
           rankLabel: "05",
           sceneBadge: "掃除機 30分限定半額枠",
           category: "clean",
@@ -597,6 +600,7 @@
         },
         {
           id: "jpia100",
+          lpUrl: "jpi-a100/",
           rankLabel: "06",
           sceneBadge: "定番圧力IH炊飯器（実勢比約18%安）",
           category: "kitchen",
@@ -916,6 +920,11 @@
               ${p.affiliateLabel} ↗
             </a>` : `
             <p class="text-center text-[11px] text-slate-400 font-bold py-1">※ この商品の購入リンクは準備中です（12/4のセール開始時に公開予定）</p>`}
+
+            ${p.lpUrl ? `
+            <a href="${p.lpUrl}" class="block w-full text-center py-2 px-4 rounded-xl bg-white hover:bg-amber-50 border border-slate-300 text-slate-800 font-bold text-xs sm:text-sm transition">
+              この商品の詳しい個別ページを見る →
+            </a>` : ``}
 
             <details class="group">
               <summary class="cursor-pointer select-none flex items-center justify-center gap-1.5 py-2 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs font-bold text-slate-700">
