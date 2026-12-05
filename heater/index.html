@@ -535,6 +535,7 @@
         },
         {
           id: "rhj65l0915",
+          soldOut: true,
           rankLabel: "04",
           sceneBadge: "寝室（静音・乾燥対策） No.1",
           name: "デロンギ ユニカルド オイルヒーター",
@@ -1172,6 +1173,7 @@
 
           <div class="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
             <span class="text-base sm:text-lg font-black text-amber-800">${p.priceText}</span>
+            ${p.soldOut ? `<span class="inline-block text-[11px] font-black text-white bg-slate-500 px-2 py-0.5 rounded">売り切れ（2026年12月5日確認）</span>` : ""}
             <a href="${p.priceSourceUrl}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-slate-500 underline hover:text-amber-700">
               ${p.priceSource} ↗
             </a>
@@ -1213,8 +1215,8 @@
           <!-- CTAボタン群（楽天アフィリエイト枠はブリオ側差し込み用に href="#"） -->
           <div class="mt-3.5 pt-3 border-t border-slate-100 space-y-2">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              <a href="${p.affiliateUrl}" data-rakuten-cta="${p.id}" class="block w-full text-center py-2.5 px-3 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-black text-xs sm:text-sm shadow-sm transition">
-                ${p.affiliateLabel} ↗
+              <a href="${p.affiliateUrl}" data-rakuten-cta="${p.id}" class="block w-full text-center py-2.5 px-3 rounded-xl ${p.soldOut ? "bg-slate-400 hover:bg-slate-400" : "bg-amber-600 hover:bg-amber-700"} text-white font-black text-xs sm:text-sm shadow-sm transition">
+                ${p.soldOut ? "売り切れ（2026年12月5日確認）｜" : ""}${p.affiliateLabel} ↗
               </a>
               <a href="${p.lpUrl}" target="_blank" rel="noopener noreferrer" class="block w-full text-center py-2.5 px-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-sm shadow-sm transition">
                 詳細検証LP・口コミ分析を読む ↗
