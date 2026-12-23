@@ -186,7 +186,7 @@
             <tr class="bg-slate-900 text-white">
               <th class="p-2.5 font-bold">用途No.1・商品名</th>
               <th class="p-2.5 font-bold">分類・タイプ</th>
-              <th class="p-2.5 font-bold">調査時最安 / リンク作成時点</th>
+              <th class="p-2.5 font-bold">調査時最安 / 2026年12月23日確認価格</th>
               <th class="p-2.5 font-bold">主要仕様・検証スコア</th>
               <th class="p-2.5 font-bold">香り・サイズ等</th>
             </tr>
@@ -252,7 +252,7 @@
         <div class="text-sm font-black text-slate-900 mb-2.5">🔥 使い捨てカイロ 1ヶ月ランニングコスト試算</div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3">
           <div>
-            <label for="sim-kairo-type" class="block text-xs font-bold text-slate-700 mb-1">カイロの種類（リンク作成時点単価目安）</label>
+            <label for="sim-kairo-type" class="block text-xs font-bold text-slate-700 mb-1">カイロの種類（表示価格での単価目安）</label>
             <select id="sim-kairo-type" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs font-bold text-slate-800">
               <option value="body" data-unit="29.8">ホッカイロ 貼るレギュラー（約29.8円/個・10個298円）</option>
               <option value="foot" data-unit="72.0">オンパックス 貼るくつ下用（約72.0円/足・15足1,080円）</option>
@@ -272,12 +272,12 @@
           <div class="text-xs text-slate-600">1日あたり目安：約 <strong id="sim-kairo-day" class="text-slate-900">29.8</strong>円</div>
           <div class="text-base font-black text-amber-700">1ヶ月合計目安：約<span id="sim-kairo-month">596</span>円</div>
         </div>
-        <p class="text-[11px] text-slate-500 mt-2">※本体価格（リンク作成時点）に基づく単価試算です。送料はまとめ買い等で無料になる条件を想定しています。</p>
+        <p class="text-[11px] text-slate-500 mt-2">※本体価格（2026年12月23日確認の表示価格）に基づく単価試算です。送料はまとめ買い等で無料になる条件を想定しています。</p>
       </div>
 
       <!-- サンドラッグ4品＋乾燥対策まとめ買いチェック -->
       <div class="bg-slate-50 rounded-xl border border-slate-200 p-3.5">
-        <div class="text-sm font-black text-slate-900 mb-2">🛍️ ドラッグストア同梱シミュレーション（リンク作成時点価格）</div>
+        <div class="text-sm font-black text-slate-900 mb-2">🛍️ ドラッグストア同梱シミュレーション（表示価格）</div>
         <div class="grid grid-cols-2 gap-2 text-xs mb-3" id="bundle-checks">
           <label class="flex items-center gap-2 bg-white p-2 rounded-lg border border-slate-200 cursor-pointer">
             <input type="checkbox" class="bundle-cb accent-amber-600" value="1078" checked />
@@ -331,7 +331,7 @@
           </div>
           <div class="bg-white rounded-lg p-2.5 border border-slate-200/80">
             <div class="font-bold text-slate-900">⚠️ 価格・クーポン・画像の注意点</div>
-            <p class="mt-0.5">Neutrogena 50gのメーカー希望小売価格および楽天24のKenvue最大20%OFFクーポンの個別対象可否は未確認です。また、各商品のリンク作成時点価格は調査時最安と異なる場合があるため、最終金額（送料含む）は必ず販売ページでご確認ください。</p>
+            <p class="mt-0.5">Neutrogena 50gのメーカー希望小売価格および楽天24のKenvue最大20%OFFクーポンの個別対象可否は未確認です。また、各商品の表示価格は調査時最安と異なる場合があるため、最終金額（送料含む）は必ず販売ページでご確認ください。</p>
           </div>
         </div>
       </div>
@@ -342,7 +342,7 @@
   <!-- フッター -->
   <footer class="w-full max-w-3xl mx-auto px-3 sm:px-5 mt-8 pt-5 border-t border-slate-200 text-xs text-slate-500 space-y-1.5">
     <p class="font-bold text-slate-700">【広告表記・免責事項】</p>
-    <p>本ページはプロモーション（アフィリエイト広告）を含みます。掲載している税込価格・仕様は2026年12月2日時点のメーカー公式情報および楽天市場等の調査に基づく目安であり、最新の価格・送料・在庫状況は各販売ページにて必ずご確認ください。指定医薬部外品の効能・効果は公式表示の範囲に基づく記載です。</p>
+    <p>本ページはプロモーション（アフィリエイト広告）を含みます。掲載している税込価格・仕様は2026年12月2日時点のメーカー公式情報および楽天市場等の調査に基づく目安であり、楽天リンク商品の価格・在庫は2026年12月23日に再確認済みです。最新の価格・送料・在庫状況は各販売ページにて必ずご確認ください。指定医薬部外品の効能・効果は公式表示の範囲に基づく記載です。</p>
     <p class="pt-2"><a href="../" class="font-bold text-slate-700 underline underline-offset-2 hover:text-slate-900">← LIFEOPT LAB トップページへ（他の比較データベースを見る）</a></p>
     <p class="pt-1 text-slate-400">© 2026 LIFEOPT LAB All Rights Reserved.</p>
   </footer>
@@ -352,9 +352,9 @@
     const PAGE_DATA = {
       saleConfig: {
         enabled: true,
-        endDate: "2026-12-11",
-        text: "楽天スーパーSALE（12/4 20:00〜12/11 1:59）で楽天24・ドラッグストア系の日用品還元＆買いまわりがお得",
-        periodLabel: "2026/12/11まで"
+        endDate: "2026-12-31",
+        text: "楽天リンク商品の価格・在庫は2026年12月23日確認。ホッカイロは売り切れ、グンゼ KL9846Bは2,375円（12/28 08:59まで）です",
+        periodLabel: "2026/12/23確認"
       },
 
       summarySlideImageUrl: "",
@@ -369,7 +369,7 @@
           name: "ユースキン 120gボトル",
           model: "指定医薬部外品（販売名：ユースキンAa）",
           type: "指定医薬部外品クリーム",
-          priceText: "1,078円（リンク作成時点・税込）",
+          priceText: "1,078円（税込・2026年12月23日確認）",
           priceSource: "サンドラッグe-shop（送料別約600円 / 調査時最安880円〜 / 希望小売1,364円）",
           score: "4.8",
           affiliateLabel: "楽天・ECで最新価格と在庫を見る",
@@ -409,7 +409,7 @@
           name: "Neutrogena インテンスリペア ハンドクリーム",
           model: "50g（無香料・超乾燥肌用）",
           type: "化粧品（ハンドクリーム）",
-          priceText: "575円（リンク作成時点・税込）",
+          priceText: "575円（税込・2026年12月23日確認）",
           priceSource: "サンドラッグe-shop（調査時最安498円）",
           score: "4.7",
           affiliateLabel: "楽天・ECで最新価格と在庫を見る",
@@ -449,7 +449,7 @@
           name: "ユリアージュ モイストリップ 無香料",
           model: "4g（佐藤製薬）",
           type: "化粧品（リップクリーム）",
-          priceText: "762円（リンク作成時点・税込）",
+          priceText: "762円（税込・2026年12月23日確認）",
           priceSource: "サンドラッグe-shop（公式1,089円 / 調査時参考749円〜）",
           score: "4.9",
           affiliateLabel: "楽天・ECで最新価格と在庫を見る",
@@ -489,7 +489,7 @@
           name: "Neutrogena インテンスリペア CICA高保湿クリーム",
           model: "200g（顔・からだ用）",
           type: "化粧品（全身保湿クリーム）",
-          priceText: "2,687円（リンク作成時点・税込）",
+          priceText: "2,687円（税込・2026年12月23日確認）",
           priceSource: "楽天24 コスメ館（調査時楽天最安2,180円〜送料別 / ヤマダ2,240円）",
           score: "4.8",
           affiliateLabel: "楽天24等で最新価格と在庫を見る",
@@ -529,7 +529,7 @@
           name: "興和 ホッカイロ 貼るレギュラー 10個入",
           model: "衣類に貼るタイプ（日本製）",
           type: "使い捨てカイロ",
-          priceText: "298円（リンク作成時点・税込）",
+          priceText: "298円（税込・売り切れ・2026年12月23日確認）",
           priceSource: "姫路流通センター（1個約29.8円・送料別 / 調査時328円〜）",
           score: "4.7",
           affiliateLabel: "楽天・ECで最新価格と在庫を見る",
@@ -537,7 +537,7 @@
           imageUrl: "https://thumbnail.image.rakuten.co.jp/@0_mall/at-life/cabinet/e/4987067826902.jpg",
           officialWidgetHtml: "",
           lifeBenefit: "朝貼って帰宅まで暖かさが続く14時間持続。1個約29.8円の最安水準で、毎日の通勤・通学をコスパよく温める。",
-          selectionReason: "平均温度53℃・最高64℃・持続14時間（40℃以上保持・都条例測定値）と日常用で最長クラス。リンク作成時点の1個単価は約29.8円と極めて安価（サイズ130×95mm）。",
+          selectionReason: "平均温度53℃・最高64℃・持続14時間（40℃以上保持・都条例測定値）と日常用で最長クラス。2026年12月23日確認の表示価格298円（売り切れ）での1個単価は約29.8円と極めて安価（サイズ130×95mm）。",
           specs: {
             classType: "衣類に貼るレギュラー（10個入）",
             keySpec: "平均53℃ / 最高64℃ / 持続14時間",
@@ -569,7 +569,7 @@
           name: "エステー オンパックス 貼るくつ下用 15足入",
           model: "靴下つま先用（黒・白）",
           type: "足用使い捨てカイロ",
-          priceText: "1,080円（リンク作成時点・税込）",
+          priceText: "1,080円（税込・2026年12月23日確認）",
           priceSource: "サンドラッグe-shop（1足約72円 / 調査時978円〜）",
           score: "4.6",
           affiliateLabel: "楽天・ECで最新価格と在庫を見る",
@@ -609,8 +609,8 @@
           name: "グンゼ キレイラボ 完全無縫製 8分袖ウォーマー",
           model: "KL9846B（吸湿発熱・肌側微起毛）",
           type: "完全無縫製防寒インナー",
-          priceText: "2,640円（リンク作成時点・税込）",
-          priceSource: "グンゼオンラインショップ（＋送料460円 / M・L・LL / 4色展開）",
+          priceText: "2,375円（通常2,640円・税込・2026年12月28日08:59まで・2026年12月23日確認）",
+          priceSource: "グンゼオンラインショップ 2,375円（通常2,640円、販売期間は2026年12月28日08:59まで、2026年12月23日確認）",
           score: "4.7",
           affiliateLabel: "グンゼ公式・ECでサイズと色を見る",
           affiliateUrl: "https://hb.afl.rakuten.co.jp/ichiba/5a40ee2b.a821c652.5a40ee2c.e3a8c5e9/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgunze%2Fkl9846b%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D",
@@ -670,7 +670,7 @@
           tip: "【マイベスト／プチ研の検証】「化繊100%は発熱・薄さに強く、綿混は肌あたりのやさしさに強い」。冬の乾燥によるかゆみを防ぐにはシームレス（完全無縫製）が有効です。",
           items: [
             { title: "完全無縫製・転写タグ・カットオフのメリット", badge: "かゆみ・ライン対策", desc: "縫い糸を使わず接着し、洗濯タグもプリントにすることで肌との摩擦を軽減。ニットやシャツの下に着てもラインが響きにくい設計です。" },
-            { title: "型番の違いに注意（KL9846B vs KL9746A等）", badge: "購入前チェック", desc: "同じキレイラボでもKL9846Bは「吸湿発熱・肌側微起毛・保湿加工（2,640円）」、KL9746Aは「部分保温（2,475円）」など仕様が異なります。" }
+            { title: "型番の違いに注意（KL9846B vs KL9746A等）", badge: "購入前チェック", desc: "同じキレイラボでもKL9846Bは「吸湿発熱・肌側微起毛・保湿加工（通常2,640円、2026年12月23日確認では2,375円）」、KL9746Aは「部分保温（2,475円）」など仕様が異なります。" }
           ]
         }
       ],
